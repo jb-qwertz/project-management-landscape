@@ -12,11 +12,11 @@
 - {slug: wrike, name: "Wrike", url: "https://www.wrike.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: procore, name: "Procore", url: "https://www.procore.com/", status: done, newsletter_url: "https://www.procore.com/", last_verified: 2026-12-16}
 - {slug: jira, name: "Jira", url: "https://www.atlassian.com/software/jira", status: done, newsletter_url: null, last_verified: 2026-12-16}
-- {slug: celoxis, name: "Celoxis", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: scoro, name: "Scoro", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: teamleader-focus, name: "Teamleader Focus", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: paymo, name: "Paymo", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: factro, name: "factro", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: celoxis, name: "Celoxis", url: "https://www.celoxis.com/", status: done, newsletter_url: "https://www.celoxis.com/", last_verified: 2026-12-16}
+- {slug: scoro, name: "Scoro", url: "https://www.scoro.com/", status: done, newsletter_url: "https://www.scoro.com/", last_verified: 2026-12-16}
+- {slug: teamleader-focus, name: "Teamleader Focus", url: "https://www.teamleader.eu/en/focus", status: done, newsletter_url: "https://www.teamleader.eu/en/focus", last_verified: 2026-12-16}
+- {slug: paymo, name: "Paymo", url: "https://www.paymoapp.com/", status: done, newsletter_url: "https://www.paymoapp.com/", last_verified: 2026-12-16}
+- {slug: factro, name: "factro", url: "https://www.factro.de/", status: done, newsletter_url: "https://www.factro.de/", last_verified: 2026-12-16}
 - {slug: stackfield, name: "Stackfield", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: zoho-projects, name: "Zoho Projects", url: "https://www.zoho.com/projects/", status: done, newsletter_url: "https://www.zoho.com/projects/", last_verified: 2026-12-16}
 - {slug: planisware, name: "Planisware", url: null, status: todo, newsletter_url: null, last_verified: null}
