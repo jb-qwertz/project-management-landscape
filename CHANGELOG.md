@@ -9,3 +9,4 @@ Spec changes per month. Format: `YYYY-MM-DD · <vendor> · <what changed> · <so
 - 2026-12-16 · template, all · Removed "German UI" (redundant with "UI languages"; decided by Johannes). 41 capabilities.
 - 2026-12-16 · clickup, monday, jira, smartsheet, wrike · Specs built from vendor pages, help centres, pricing and trust pages (verification: page_read).
 - 2026-12-16 · microsoft-planner-project, primavera-p6, procore, zoho-projects, teamwork · Specs built from vendor pages, docs, pricing and trust pages (verification: page_read).
+- 2026-12-16 · celoxis, scoro, teamleader-focus, paymo, factro · Specs built from vendor pages, help centres, pricing and security pages (verification: page_read). Teamleader Focus in scope as marketed_for_pm (PM via paid Booster).
