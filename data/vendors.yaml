@@ -1,0 +1,31 @@
+# Vendor register. status: todo | done. url: official homepage, filled when the vendor is researched.
+# Seed list from Johannes (2026-12-16). New vendors are added when found (see README, Scope).
+- {slug: asana, name: Asana, url: "https://asana.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
+- {slug: openproject, name: OpenProject, url: "https://www.openproject.org/", status: done, newsletter_url: null, last_verified: 2026-12-16}
+- {slug: notion, name: Notion, url: "https://www.notion.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
+- {slug: plane, name: Plane, url: "https://plane.so/", status: done, newsletter_url: null, last_verified: 2026-12-16}
+- {slug: clickup, name: "ClickUp", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: monday, name: "monday.com", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: microsoft-planner-project, name: "Microsoft Planner / Project", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: primavera-p6, name: "Primavera P6", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: smartsheet, name: "Smartsheet", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: wrike, name: "Wrike", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: procore, name: "Procore", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: jira, name: "Jira", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: celoxis, name: "Celoxis", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: scoro, name: "Scoro", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: teamleader-focus, name: "Teamleader Focus", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: paymo, name: "Paymo", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: factro, name: "factro", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: stackfield, name: "Stackfield", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: zoho-projects, name: "Zoho Projects", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: planisware, name: "Planisware", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: projectlibre, name: "ProjectLibre", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: teamwork, name: "Teamwork.com", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: awork, name: "awork", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: activecollab, name: "ActiveCollab", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: meistertask, name: "MeisterTask", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: ganttpro, name: "GanttPRO", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: projectmanager, name: "ProjectManager", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: basecamp, name: "Basecamp", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: planradar, name: "PlanRadar", url: null, status: todo, newsletter_url: null, last_verified: null}
