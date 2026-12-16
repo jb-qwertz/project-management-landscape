@@ -24,7 +24,6 @@ newsletter_url: null
 capabilities:
   segment_scale: not_stated
   ui_languages: not_stated
-  german_ui: not_stated
   reference_customers: not_stated
   free_plan: not_stated
   pricing_public: not_stated
@@ -99,7 +98,6 @@ capabilities:
 |---|---|---|---|---|
 | Company size focus | — Not stated | — | — | — |
 | UI languages | — Not stated | — | — | — |
-| German UI | — Not stated | — | — | — |
 | Reference customers | — Not stated | — | — | — |
 | Free plan | — Not stated | — | — | — |
 | Public pricing | — Not stated | — | — | — |

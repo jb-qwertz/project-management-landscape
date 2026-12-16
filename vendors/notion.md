@@ -17,7 +17,6 @@ newsletter_url: null
 capabilities:
   segment_scale: yes
   ui_languages: yes
-  german_ui: yes
   reference_customers: yes
   free_plan: yes
   pricing_public: yes
@@ -81,7 +80,6 @@ capabilities:
 |---|---|---|---|---|
 | Company size focus | ✅ Yes | Free for individuals to Enterprise; "teams of 100 to 1000+" | Notion | S2, S3 |
 | UI languages | ✅ Yes | 22 languages incl. English, German, French, Japanese, Spanish, Italian | Notion | S8 |
-| German UI | ✅ Yes | German available | Notion | S8 |
 | Reference customers | ✅ Yes | Logos: OpenAI, Volvo, Figma, Nvidia, Ramp, Lamborghini, Vercel | Notion | S1, S2 |
 | Free plan | ✅ Yes | Free: 5 MB uploads, 7-day page history, 10 guests | Notion | S3 |
 | Public pricing | ✅ Yes | Plus and Business prices public; Enterprise custom | Notion | S3 |

@@ -17,7 +17,6 @@ newsletter_url: null
 capabilities:
   segment_scale: yes
   ui_languages: yes
-  german_ui: yes
   reference_customers: yes
   free_plan: yes
   pricing_public: yes
@@ -81,7 +80,6 @@ capabilities:
 |---|---|---|---|---|
 | Company size focus | ✅ Yes | Free up to 12 users to Enterprise Grid; migrations for "100,000+" | Plane | S1, S3 |
 | UI languages | ✅ Yes | 21 languages incl. English, German, French, Spanish, Polish, Czech | Plane | S10 |
-| German UI | ✅ Yes | German available | Plane | S10 |
 | Reference customers | ✅ Yes | Logos: Sony, Aramco, Dolby, Accenture, Amazon, République Française | Plane | S1 |
 | Free plan | ✅ Yes | Free cloud plan up to 12 users; Community edition open source | Plane | S2, S3 |
 | Public pricing | ✅ Yes | Pro and Business prices public; Enterprise Grid on request | Plane | S3 |

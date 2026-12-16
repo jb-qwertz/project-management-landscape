@@ -49,7 +49,7 @@ General workspaces that are assembled into a PM tool (e.g. Notion) therefore sco
 ## Rules
 
 - The template is a living starting point. Categories evolve with research findings; each template change is logged in `CHANGELOG.md` and applied to all vendor files.
-- Same structure for every vendor. Categories are never removed; empty ones say "— Not stated".
+- Same structure for every vendor. Empty categories say "— Not stated". A category is removed only by decision of the project owner, logged in `CHANGELOG.md`.
 - English only (sources may be English or German). Brief: detail cells max. 15 words.
 - Every filled cell cites a source.
 - The "self-positioning" section records what each vendor highlights about itself (USP, differentiation). These are claims, not verified facts.

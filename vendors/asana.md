@@ -17,7 +17,6 @@ newsletter_url: null
 capabilities:
   segment_scale: yes
   ui_languages: yes
-  german_ui: yes
   reference_customers: yes
   free_plan: yes
   pricing_public: yes
@@ -81,7 +80,6 @@ capabilities:
 |---|---|---|---|---|
 | Company size focus | ✅ Yes | From 2-person free plan to Enterprise; claims "85% of Fortune 100" (Dec 2023) | Asana | S1, S2 |
 | UI languages | ✅ Yes | 13 languages incl. English, German, French, Japanese, Spanish, Italian | Asana | S9 |
-| German UI | ✅ Yes | German available | Asana | S9 |
 | Reference customers | ✅ Yes | Logos: Amazon, Accenture, Johnson & Johnson, Dell, Merck | Asana | S1 |
 | Free plan | ✅ Yes | Personal: free for up to 2 users | Asana | S2 |
 | Public pricing | ✅ Yes | Starter and Advanced prices public; Enterprise on request | Asana | S2 |
