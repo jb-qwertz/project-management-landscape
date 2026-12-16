@@ -17,7 +17,6 @@ newsletter_url: null
 capabilities:
   segment_scale: yes
   ui_languages: yes
-  german_ui: not_stated
   reference_customers: yes
   free_plan: yes
   pricing_public: yes
@@ -81,7 +80,6 @@ capabilities:
 |---|---|---|---|---|
 | Company size focus | ✅ Yes | Community without user minimum; paid editions from 25, 100 or 250 users | All | S2 |
 | UI languages | ✅ Yes | Over 30 languages, many translated by the community | OpenProject | S10 |
-| German UI | — Not stated | — | — | — |
 | Reference customers | ✅ Yes | Siemens, Stadt Köln, Deutsche Bahn, Fraunhofer, Charité, Greenpeace | OpenProject | S1 |
 | Free plan | ✅ Yes | Community edition free and open source | Community | S2 |
 | Public pricing | ✅ Yes | Basic to Premium prices public; Corporate on request | Enterprise | S2 |
