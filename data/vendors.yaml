@@ -17,13 +17,13 @@
 - {slug: teamleader-focus, name: "Teamleader Focus", url: "https://www.teamleader.eu/en/focus", status: done, newsletter_url: "https://www.teamleader.eu/en/focus", last_verified: 2026-12-16}
 - {slug: paymo, name: "Paymo", url: "https://www.paymoapp.com/", status: done, newsletter_url: "https://www.paymoapp.com/", last_verified: 2026-12-16}
 - {slug: factro, name: "factro", url: "https://www.factro.de/", status: done, newsletter_url: "https://www.factro.de/", last_verified: 2026-12-16}
-- {slug: stackfield, name: "Stackfield", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: stackfield, name: "Stackfield", url: "https://www.stackfield.com/", status: done, newsletter_url: "https://www.stackfield.com/", last_verified: 2026-12-16}
 - {slug: zoho-projects, name: "Zoho Projects", url: "https://www.zoho.com/projects/", status: done, newsletter_url: "https://www.zoho.com/projects/", last_verified: 2026-12-16}
-- {slug: planisware, name: "Planisware", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: projectlibre, name: "ProjectLibre", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: planisware, name: "Planisware", url: "https://planisware.com/", status: done, newsletter_url: "https://planisware.com/", last_verified: 2026-12-16}
+- {slug: projectlibre, name: "ProjectLibre", url: "https://www.projectlibre.com/", status: done, newsletter_url: "https://www.projectlibre.com/", last_verified: 2026-12-16}
 - {slug: teamwork, name: "Teamwork.com", url: "https://www.teamwork.com/", status: done, newsletter_url: "https://www.teamwork.com/", last_verified: 2026-12-16}
-- {slug: awork, name: "awork", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: activecollab, name: "ActiveCollab", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: awork, name: "awork", url: "https://www.awork.com/", status: done, newsletter_url: "https://www.awork.com/", last_verified: 2026-12-16}
+- {slug: activecollab, name: "ActiveCollab", url: "https://activecollab.com/", status: done, newsletter_url: "https://activecollab.com/", last_verified: 2026-12-16}
 - {slug: meistertask, name: "MeisterTask", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: ganttpro, name: "GanttPRO", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: projectmanager, name: "ProjectManager", url: null, status: todo, newsletter_url: null, last_verified: null}
