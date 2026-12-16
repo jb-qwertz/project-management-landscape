@@ -1,0 +1,69 @@
+# Vendor segments for the segment views (analysis/segments.md, analysis/segment-heatmap.svg).
+# Segment list approved by Johannes on 2026-12-16; a vendor may belong to several segments.
+# basis: "approved" = placed there in the approved proposal;
+#        otherwise the spec fact (with source) that puts the vendor in an additional segment.
+# The EU-hosting view is a filter, not a segment: built from eu_hosting == yes in data/matrix.csv.
+
+segments:
+  - id: work-management
+    name: "Work management (general)"
+    rule: "Broad work and project management for any team; no single industry or function focus."
+    members:
+      - {slug: asana, basis: approved}
+      - {slug: clickup, basis: approved}
+      - {slug: monday, basis: approved}
+      - {slug: wrike, basis: approved}
+      - {slug: smartsheet, basis: approved}
+      - {slug: zoho-projects, basis: approved}
+      - {slug: meistertask, basis: approved}
+      - {slug: basecamp, basis: approved}
+      - {slug: microsoft-planner-project, basis: approved}
+      - {slug: notion, basis: approved}
+
+  - id: enterprise-ppm
+    name: "Enterprise PPM and scheduling"
+    rule: "Portfolio management or CPM scheduling as the core offer, or a dedicated PPM product."
+    members:
+      - {slug: planisware, basis: approved}
+      - {slug: celoxis, basis: approved}
+      - {slug: primavera-p6, basis: approved}
+      - {slug: projectlibre, basis: approved}
+      - {slug: projectmanager, basis: approved}
+      - {slug: ganttpro, basis: approved}
+      - {slug: microsoft-planner-project, basis: "Dedicated on-premises PPM product Project Server; portfolios and demand management in Plan 3 (vendors/microsoft-planner-project.md S2, S4)"}
+
+  - id: agencies-services
+    name: "Agencies and professional services"
+    rule: "Built for client work: time, budgets and billing per client or project."
+    members:
+      - {slug: scoro, basis: approved}
+      - {slug: teamwork, basis: approved}
+      - {slug: awork, basis: approved}
+      - {slug: activecollab, basis: approved}
+      - {slug: paymo, basis: approved}
+      - {slug: teamleader-focus, basis: approved}
+
+  - id: construction
+    name: "Construction"
+    rule: "Vendor labels construction as its industry focus."
+    members:
+      - {slug: procore, basis: approved}
+      - {slug: planradar, basis: approved}
+      - {slug: primavera-p6, basis: "Focus label industry: construction; \"Manage construction projects of any size\" (vendors/primavera-p6.md S1)"}
+
+  - id: software-development
+    name: "Software development"
+    rule: "Built for software teams: issues, sprints, backlogs."
+    members:
+      - {slug: jira, basis: approved}
+      - {slug: plane, basis: approved}
+      - {slug: openproject, basis: approved}
+
+  - id: dach-secure
+    name: "DACH secure collaboration"
+    rule: "HQ in Germany, Austria or Switzerland, and security or data sovereignty is the vendor's headline claim."
+    members:
+      - {slug: stackfield, basis: approved}
+      - {slug: factro, basis: approved}
+      - {slug: meistertask, basis: "Vienna HQ; \"The secure work management platform for teams\", hosted in Germany (vendors/meistertask.md S1, S3)"}
+      - {slug: openproject, basis: "Berlin HQ; \"sovereign open source project and product management\" (vendors/openproject.md S1)"}

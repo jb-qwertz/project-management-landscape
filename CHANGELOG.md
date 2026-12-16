@@ -12,3 +12,4 @@ Spec changes per month. Format: `YYYY-MM-DD · <vendor> · <what changed> · <so
 - 2026-12-16 · celoxis, scoro, teamleader-focus, paymo, factro · Specs built from vendor pages, help centres, pricing and security pages (verification: page_read). Teamleader Focus in scope as marketed_for_pm (PM via paid Booster).
 - 2026-12-16 · stackfield, planisware, projectlibre, awork, activecollab · Specs built from vendor pages, help centres, pricing, security pages and code repo (verification: page_read).
 - 2026-12-16 · meistertask, ganttpro, projectmanager, basecamp, planradar · Specs built from vendor pages, help centres, pricing and security pages (verification: page_read). All 29 seed vendors done.
+- 2026-12-16 · analysis · Segments register (6 approved segments, multiple memberships allowed; EU hosting as filter), capability heatmap, segment heatmap, generated segment views, cross-vendor patterns (sections 1–3, 5; section 4 waits for buying-signals research).
