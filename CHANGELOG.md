@@ -7,3 +7,4 @@ Spec changes per month. Format: `YYYY-MM-DD · <vendor> · <what changed> · <so
 - 2026-12-16 · template · Rating adds `partial_diy` (user builds it from databases, templates or formulas); `scope_basis` (core_pm | marketed_for_pm); focus `labels`; self-positioning section for vendor claims.
 - 2026-12-16 · asana, openproject, notion, plane · Pilot specs built from vendor pages, docs and pricing pages (verification: page_read).
 - 2026-12-16 · template, all · Removed "German UI" (redundant with "UI languages"; decided by Johannes). 41 capabilities.
+- 2026-12-16 · clickup, monday, jira, smartsheet, wrike · Specs built from vendor pages, help centres, pricing and trust pages (verification: page_read).

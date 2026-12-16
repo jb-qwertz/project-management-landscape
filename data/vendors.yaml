@@ -4,14 +4,14 @@
 - {slug: openproject, name: OpenProject, url: "https://www.openproject.org/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: notion, name: Notion, url: "https://www.notion.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: plane, name: Plane, url: "https://plane.so/", status: done, newsletter_url: null, last_verified: 2026-12-16}
-- {slug: clickup, name: "ClickUp", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: monday, name: "monday.com", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: clickup, name: "ClickUp", url: "https://clickup.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
+- {slug: monday, name: "monday.com", url: "https://monday.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: microsoft-planner-project, name: "Microsoft Planner / Project", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: primavera-p6, name: "Primavera P6", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: smartsheet, name: "Smartsheet", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: wrike, name: "Wrike", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: smartsheet, name: "Smartsheet", url: "https://www.smartsheet.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
+- {slug: wrike, name: "Wrike", url: "https://www.wrike.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: procore, name: "Procore", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: jira, name: "Jira", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: jira, name: "Jira", url: "https://www.atlassian.com/software/jira", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: celoxis, name: "Celoxis", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: scoro, name: "Scoro", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: teamleader-focus, name: "Teamleader Focus", url: null, status: todo, newsletter_url: null, last_verified: null}
