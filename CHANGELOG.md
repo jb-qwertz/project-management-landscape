@@ -13,3 +13,4 @@ Spec changes per month. Format: `YYYY-MM-DD · <vendor> · <what changed> · <so
 - 2026-12-16 · stackfield, planisware, projectlibre, awork, activecollab · Specs built from vendor pages, help centres, pricing, security pages and code repo (verification: page_read).
 - 2026-12-16 · meistertask, ganttpro, projectmanager, basecamp, planradar · Specs built from vendor pages, help centres, pricing and security pages (verification: page_read). All 29 seed vendors done.
 - 2026-12-16 · analysis · Segments register (6 approved segments, multiple memberships allowed; EU hosting as filter), capability heatmap, segment heatmap, generated segment views, cross-vendor patterns (sections 1–3, 5; section 4 waits for buying-signals research).
+- 2026-12-16 · analysis · Buying signals (E1–E11: lifecycle notices, Bitkom, Capterra, Gartner, PMI, openDesk); patterns section 4 filled; Planview noted as vendor candidate.
