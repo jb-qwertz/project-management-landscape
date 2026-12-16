@@ -6,11 +6,11 @@
 - {slug: plane, name: Plane, url: "https://plane.so/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: clickup, name: "ClickUp", url: "https://clickup.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: monday, name: "monday.com", url: "https://monday.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
-- {slug: microsoft-planner-project, name: "Microsoft Planner / Project", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: primavera-p6, name: "Primavera P6", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: microsoft-planner-project, name: "Microsoft Planner / Project", url: "https://www.microsoft.com/en-us/microsoft-365/planner/microsoft-planner", status: done, newsletter_url: "https://www.microsoft.com/en-us/microsoft-365/planner/microsoft-planner", last_verified: 2026-12-16}
+- {slug: primavera-p6, name: "Primavera P6", url: "https://www.oracle.com/construction-engineering/primavera-p6/", status: done, newsletter_url: "https://www.oracle.com/construction-engineering/primavera-p6/", last_verified: 2026-12-16}
 - {slug: smartsheet, name: "Smartsheet", url: "https://www.smartsheet.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: wrike, name: "Wrike", url: "https://www.wrike.com/", status: done, newsletter_url: null, last_verified: 2026-12-16}
-- {slug: procore, name: "Procore", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: procore, name: "Procore", url: "https://www.procore.com/", status: done, newsletter_url: "https://www.procore.com/", last_verified: 2026-12-16}
 - {slug: jira, name: "Jira", url: "https://www.atlassian.com/software/jira", status: done, newsletter_url: null, last_verified: 2026-12-16}
 - {slug: celoxis, name: "Celoxis", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: scoro, name: "Scoro", url: null, status: todo, newsletter_url: null, last_verified: null}
@@ -18,10 +18,10 @@
 - {slug: paymo, name: "Paymo", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: factro, name: "factro", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: stackfield, name: "Stackfield", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: zoho-projects, name: "Zoho Projects", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: zoho-projects, name: "Zoho Projects", url: "https://www.zoho.com/projects/", status: done, newsletter_url: "https://www.zoho.com/projects/", last_verified: 2026-12-16}
 - {slug: planisware, name: "Planisware", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: projectlibre, name: "ProjectLibre", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: teamwork, name: "Teamwork.com", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: teamwork, name: "Teamwork.com", url: "https://www.teamwork.com/", status: done, newsletter_url: "https://www.teamwork.com/", last_verified: 2026-12-16}
 - {slug: awork, name: "awork", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: activecollab, name: "ActiveCollab", url: null, status: todo, newsletter_url: null, last_verified: null}
 - {slug: meistertask, name: "MeisterTask", url: null, status: todo, newsletter_url: null, last_verified: null}
