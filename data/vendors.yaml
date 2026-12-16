@@ -24,8 +24,8 @@
 - {slug: teamwork, name: "Teamwork.com", url: "https://www.teamwork.com/", status: done, newsletter_url: "https://www.teamwork.com/", last_verified: 2026-12-16}
 - {slug: awork, name: "awork", url: "https://www.awork.com/", status: done, newsletter_url: "https://www.awork.com/", last_verified: 2026-12-16}
 - {slug: activecollab, name: "ActiveCollab", url: "https://activecollab.com/", status: done, newsletter_url: "https://activecollab.com/", last_verified: 2026-12-16}
-- {slug: meistertask, name: "MeisterTask", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: ganttpro, name: "GanttPRO", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: projectmanager, name: "ProjectManager", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: basecamp, name: "Basecamp", url: null, status: todo, newsletter_url: null, last_verified: null}
-- {slug: planradar, name: "PlanRadar", url: null, status: todo, newsletter_url: null, last_verified: null}
+- {slug: meistertask, name: "MeisterTask", url: "https://www.meistertask.com/", status: done, newsletter_url: "https://www.meistertask.com/", last_verified: 2026-12-16}
+- {slug: ganttpro, name: "GanttPRO", url: "https://ganttpro.com/", status: done, newsletter_url: "https://ganttpro.com/", last_verified: 2026-12-16}
+- {slug: projectmanager, name: "ProjectManager", url: "https://www.projectmanager.com/", status: done, newsletter_url: "https://www.projectmanager.com/", last_verified: 2026-12-16}
+- {slug: basecamp, name: "Basecamp", url: "https://basecamp.com/", status: done, newsletter_url: "https://basecamp.com/", last_verified: 2026-12-16}
+- {slug: planradar, name: "PlanRadar", url: "https://www.planradar.com/", status: done, newsletter_url: "https://www.planradar.com/", last_verified: 2026-12-16}
