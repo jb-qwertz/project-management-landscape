@@ -18,6 +18,7 @@ Structure and workflow follow the monitoring landscape (`jb-qwertz/monitoring-la
 | `analysis/buying-signals.md` | External evidence: triggers, buyer needs, analyst coverage (secondary sources, with confidence) |
 | `analysis/segments.md` | Segment views (generated): members, strengths, gaps |
 | `analysis/*.svg` | Capability heatmap in two maintained versions, sorted by coverage and clustered in capability peer groups (`scripts/build_heatmap.py`), and segment heatmap with peer groups and a segment legend (`scripts/build_segments.py`), in JBG colours |
+| `docs/newsletter.md` | Quarterly external newsletter "Project Management Software": decisions and open items |
 | `design/logo/` | JBG advisory logo used in the charts |
 | `CHANGELOG.md` | What changed in which spec, per month |
 
