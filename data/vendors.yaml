@@ -29,3 +29,4 @@
 - {slug: projectmanager, name: "ProjectManager", url: "https://www.projectmanager.com/", status: done, newsletter_url: "https://www.projectmanager.com/", last_verified: 2026-12-16}
 - {slug: basecamp, name: "Basecamp", url: "https://basecamp.com/", status: done, newsletter_url: "https://basecamp.com/", last_verified: 2026-12-16}
 - {slug: planradar, name: "PlanRadar", url: "https://www.planradar.com/", status: done, newsletter_url: "https://www.planradar.com/", last_verified: 2026-12-16}
+- {slug: planview, name: "Planview", url: "https://www.planview.com/", status: done, newsletter_url: "https://newsroom.planview.com/", last_verified: 2026-12-17}

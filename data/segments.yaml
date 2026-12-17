@@ -30,6 +30,7 @@ segments:
       - {slug: projectlibre, basis: approved}
       - {slug: projectmanager, basis: approved}
       - {slug: ganttpro, basis: approved}
+      - {slug: planview, basis: "Portfolio management as core offer: \"Portfolio management is Planview's entire business\" (vendors/planview.md S1)"}
       - {slug: microsoft-planner-project, basis: "Dedicated on-premises PPM product Project Server; portfolios and demand management in Plan 3 (vendors/microsoft-planner-project.md S2, S4)"}
 
   - id: agencies-services

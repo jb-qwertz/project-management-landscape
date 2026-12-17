@@ -29,7 +29,7 @@ These sources are secondary for the landscape: they are used for the analysis on
 ## 3. Analyst coverage
 
 - **Gartner Magic Quadrant for Adaptive Project Management and Reporting (17 Sep 2025):** monday.com and Planview announce Leader positions. Report is paywalled; only vendor releases read. [E8] Medium.
-- **Planview** is not in the 29-vendor list. It is a PPM vendor named as a Leader in [E8]; candidate for the next vendor batch (qualification check pending).
+- **Planview** was added to the vendor list on 2026-12-17 after this signal (PPM is its core purpose; see [vendors/planview.md](../vendors/planview.md)).
 
 ## 4. Reviews
 

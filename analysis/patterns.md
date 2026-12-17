@@ -89,5 +89,5 @@ Ranked by strength of external evidence. Details and sources in [buying-signals.
 - **Pricing pages rendered by script:** ProjectManager and Zoho Projects prices did not load when read, so "Public pricing" is "Not stated" for them; Planisware and Primavera P6 publish no prices. High.
 - **Customization and collaboration are under-reported:** comments/chat (11 / 2) and file sharing (16) are likely more common than stated, because vendor pages rarely list them. Treat low counts there as "not published", not "missing". Medium.
 - **Company facts:** HQ missing for 10 vendors and founding year for 18; LinkedIn could not be read from the research environment. High.
-- **New vendor candidate:** Planview (Gartner APMR Leader 2025, [buying-signals.md](buying-signals.md) E8) is not yet in the list; qualification check pending. High.
+- **New vendor added:** Planview (Gartner APMR Leader 2025, [buying-signals.md](buying-signals.md) E8) added on 2026-12-17 ([vendors/planview.md](../vendors/planview.md)). Sections 1–3 and 5 still describe the 29 seed vendors; recount at the next monthly run.
 - **Segment overlaps:** Microsoft Planner / Project (work management + PPM), Primavera P6 (PPM + construction), MeisterTask and OpenProject (each in two segments); bases are listed in `data/segments.yaml`. High.
