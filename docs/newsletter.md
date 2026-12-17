@@ -1,0 +1,24 @@
+# External newsletter: Project Management Software
+
+Quarterly newsletter for external subscribers, built from public vendor news on the vendors in `data/vendors.yaml`. Modelled on the "Renewable Energy Operations" newsletter of the monitoring-landscaping repo (read-only reference): same layout v4, HubSpot drafts, picks page and blog article, adapted where the decisions below say so.
+
+## Decisions
+
+| Date | Decision |
+|---|---|
+| 2026-12-17 | Name: "Project Management Software". Tagline: "Your quarterly update: Project Management Software". |
+| 2026-12-17 | Quarterly, not monthly: issues in January, April, July and October. |
+| 2026-12-17 | Research run on the first day of each quarter (1 Jan, 1 Apr, 1 Jul, 1 Oct). Each run covers everything since the previous run. First run 2027-01-01, covering Q4 2026 (2026-10-01 to 2026-12-31). |
+| 2026-12-17 | Sources: any public source (vendor websites, newsrooms, blogs, changelogs, LinkedIn). Vendor email newsletters are paused for now (no Outlook folder yet); may be added later. |
+| 2026-12-17 | Content: product and company updates, plus webinars and case studies. Everything else (events, articles, awards, hiring) goes only into the blog article, with the type tag "Others". |
+| 2026-12-17 | Tags: **Segment** (the six segments of `data/segments.yaml`; replaces "Asset" in the monitoring newsletter) and **Type** (Software, Service, Company, Webinar, Case study). Tags describe the update, not the vendor. |
+| 2026-12-17 | HubSpot: subscription type "Project Management" and form "newsletter Project Management EN form (2026-12-17)" set up by Johannes. The form goes live once the first issue exists. |
+| 2026-12-17 | Blog: each issue also becomes an article in the existing blog "Bring your data to life", titled "Project Management Software Q<n> YYYY" (quarter covered). |
+| 2026-12-17 | Email master "Newsletter EN: PM template": Claude copies the "Newsletter EN: RE Ops template" and changes name, tagline and tag legend; design unchanged. Each issue copies the master; the master is never edited per issue. |
+| 2026-12-17 | The email never mentions GitHub, the repo, PRs or internal file paths. Summaries are our own words with links; no copied vendor text. |
+
+## Open items
+
+- Email master: needs the HubSpot service key (cloud environment "Default"); not built yet.
+- Research runbook (`docs/quarterly-update.md`), update ledger and scripts (adapted from the monitoring repo's `updates.py` and `hubspot_draft.py`).
+- Picks page and relevance score for the quarterly selection.
