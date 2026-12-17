@@ -2207,7 +2207,7 @@
 </g>
 <g><title>Oracle Primavera P6 · Invoicing: Not stated</title><rect x='926' y='924' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<text x='16' y='969' font-size='11' font-weight='700' fill='#188D90' letter-spacing='0.5'>AI</text><line x1='16' x2='948' y1='973' y2='973' stroke='#188D90' stroke-width='0.75'/>
+<text x='16' y='969' font-size='11' font-weight='700' fill='#188D90' letter-spacing='0.5'>AI AND AUTOMATION</text><line x1='16' x2='948' y1='973' y2='973' stroke='#188D90' stroke-width='0.75'/>
 <text x='222' y='991.0' font-size='11' text-anchor='end' fill='#141D1E'>AI features (24)</text>
 <g><title>Asana · AI features: Yes</title><rect x='230' y='976' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='241.0' y='991.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
@@ -2465,507 +2465,507 @@
 </g>
 <g><title>Oracle Primavera P6 · AI chat / agents: Not stated</title><rect x='926' y='1024' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<text x='16' y='1069' font-size='11' font-weight='700' fill='#188D90' letter-spacing='0.5'>PORTFOLIO AND REPORTING</text><line x1='16' x2='948' y1='1073' y2='1073' stroke='#188D90' stroke-width='0.75'/>
-<text x='222' y='1091.0' font-size='11' text-anchor='end' fill='#141D1E'>Data analysis / reports (21)</text>
-<g><title>Asana · Data analysis / reports: Yes</title><rect x='230' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='241.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<text x='222' y='1063.0' font-size='11' text-anchor='end' fill='#141D1E'>Automation (18)</text>
+<g><title>Asana · Automation: Yes</title><rect x='230' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='241.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ClickUp · Data analysis / reports: Partial</title><rect x='254' y='1076' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='265.0' cy='1087.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M265.0 1082.32 A4.68 4.68 0 0 0 265.0 1091.68 Z' fill='#0B3C41'/>
+<g><title>ClickUp · Automation: Yes</title><rect x='254' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='265.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Celoxis · Data analysis / reports: Yes</title><rect x='278' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='289.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Celoxis · Automation: Yes</title><rect x='278' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='289.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Plane · Data analysis / reports: Yes</title><rect x='302' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='313.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Plane · Automation: Yes</title><rect x='302' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='313.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Planview · Data analysis / reports: Yes</title><rect x='326' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='337.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Planview · Automation: Yes</title><rect x='326' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='337.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Wrike · Data analysis / reports: Yes</title><rect x='350' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='361.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Wrike · Automation: Yes</title><rect x='350' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='361.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>OpenProject · Data analysis / reports: Partial</title><rect x='374' y='1076' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='385.0' cy='1087.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M385.0 1082.32 A4.68 4.68 0 0 0 385.0 1091.68 Z' fill='#0B3C41'/>
+<g><title>OpenProject · Automation: Not stated</title><rect x='374' y='1048' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>monday.com · Data analysis / reports: Not stated</title><rect x='398' y='1076' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>monday.com · Automation: Yes</title><rect x='398' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='409.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>GanttPRO · Data analysis / reports: Yes</title><rect x='422' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='433.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>GanttPRO · Automation: Partial</title><rect x='422' y='1048' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='433.0' cy='1059.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M433.0 1054.32 A4.68 4.68 0 0 0 433.0 1063.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Zoho Projects · Data analysis / reports: Yes</title><rect x='446' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='457.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Zoho Projects · Automation: Yes</title><rect x='446' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='457.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Scoro · Data analysis / reports: Yes</title><rect x='470' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='481.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Scoro · Automation: Yes</title><rect x='470' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='481.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Microsoft Planner / Project · Data analysis / reports: Yes</title><rect x='494' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='505.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Microsoft Planner / Project · Automation: Not stated</title><rect x='494' y='1048' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ProjectManager · Data analysis / reports: Yes</title><rect x='518' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='529.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>ProjectManager · Automation: Yes</title><rect x='518' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='529.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Stackfield · Data analysis / reports: Partial</title><rect x='542' y='1076' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='553.0' cy='1087.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M553.0 1082.32 A4.68 4.68 0 0 0 553.0 1091.68 Z' fill='#0B3C41'/>
+<g><title>Stackfield · Automation: Yes</title><rect x='542' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='553.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>awork · Data analysis / reports: Partial</title><rect x='566' y='1076' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='577.0' cy='1087.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M577.0 1082.32 A4.68 4.68 0 0 0 577.0 1091.68 Z' fill='#0B3C41'/>
+<g><title>awork · Automation: Yes</title><rect x='566' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='577.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamwork.com · Data analysis / reports: Not stated</title><rect x='590' y='1076' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Teamwork.com · Automation: Yes</title><rect x='590' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='601.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>MeisterTask · Data analysis / reports: Yes</title><rect x='614' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='625.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>MeisterTask · Automation: Yes</title><rect x='614' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='625.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Jira · Data analysis / reports: Yes</title><rect x='638' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='649.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Jira · Automation: Yes</title><rect x='638' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='649.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Paymo · Data analysis / reports: Yes</title><rect x='662' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='673.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Paymo · Automation: Partial</title><rect x='662' y='1048' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='673.0' cy='1059.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M673.0 1054.32 A4.68 4.68 0 0 0 673.0 1063.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Notion · Data analysis / reports: Partial</title><rect x='686' y='1076' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='697.0' cy='1087.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M697.0 1082.32 A4.68 4.68 0 0 0 697.0 1091.68 Z' fill='#0B3C41'/>
+<g><title>Notion · Automation: Yes</title><rect x='686' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='697.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Smartsheet · Data analysis / reports: Yes</title><rect x='710' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='721.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Smartsheet · Automation: Yes</title><rect x='710' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='721.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>factro · Data analysis / reports: Partial</title><rect x='734' y='1076' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='745.0' cy='1087.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M745.0 1082.32 A4.68 4.68 0 0 0 745.0 1091.68 Z' fill='#0B3C41'/>
+<g><title>factro · Automation: Not stated</title><rect x='734' y='1048' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ActiveCollab · Data analysis / reports: Yes</title><rect x='758' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='769.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>ActiveCollab · Automation: Partial</title><rect x='758' y='1048' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='769.0' cy='1059.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M769.0 1054.32 A4.68 4.68 0 0 0 769.0 1063.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Planisware · Data analysis / reports: Yes</title><rect x='782' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='793.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Planisware · Automation: Yes</title><rect x='782' y='1048' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='793.0' y='1063.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamleader Focus · Data analysis / reports: Yes</title><rect x='806' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='817.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Teamleader Focus · Automation: Not stated</title><rect x='806' y='1048' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>PlanRadar · Data analysis / reports: Yes</title><rect x='830' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='841.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>PlanRadar · Automation: Partial</title><rect x='830' y='1048' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='841.0' cy='1059.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M841.0 1054.32 A4.68 4.68 0 0 0 841.0 1063.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Basecamp · Data analysis / reports: Partial</title><rect x='854' y='1076' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='865.0' cy='1087.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M865.0 1082.32 A4.68 4.68 0 0 0 865.0 1091.68 Z' fill='#0B3C41'/>
+<g><title>Basecamp · Automation: Partial</title><rect x='854' y='1048' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='865.0' cy='1059.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M865.0 1054.32 A4.68 4.68 0 0 0 865.0 1063.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Procore · Data analysis / reports: Yes</title><rect x='878' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='889.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Procore · Automation: Not stated</title><rect x='878' y='1048' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ProjectLibre · Data analysis / reports: Yes</title><rect x='902' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='913.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>ProjectLibre · Automation: Not stated</title><rect x='902' y='1048' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Oracle Primavera P6 · Data analysis / reports: Yes</title><rect x='926' y='1076' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='937.0' y='1091.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Oracle Primavera P6 · Automation: Not stated</title><rect x='926' y='1048' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<text x='222' y='1115.0' font-size='11' text-anchor='end' fill='#141D1E'>Portfolio / program (17)</text>
-<g><title>Asana · Portfolio / program: Yes</title><rect x='230' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='16' y='1093' font-size='11' font-weight='700' fill='#188D90' letter-spacing='0.5'>PORTFOLIO AND REPORTING</text><line x1='16' x2='948' y1='1097' y2='1097' stroke='#188D90' stroke-width='0.75'/>
+<text x='222' y='1115.0' font-size='11' text-anchor='end' fill='#141D1E'>Data analysis / reports (21)</text>
+<g><title>Asana · Data analysis / reports: Yes</title><rect x='230' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='241.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ClickUp · Portfolio / program: Yes</title><rect x='254' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='265.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>ClickUp · Data analysis / reports: Partial</title><rect x='254' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='265.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M265.0 1106.32 A4.68 4.68 0 0 0 265.0 1115.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Celoxis · Portfolio / program: Yes</title><rect x='278' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Celoxis · Data analysis / reports: Yes</title><rect x='278' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='289.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Plane · Portfolio / program: Partial</title><rect x='302' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='313.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M313.0 1106.32 A4.68 4.68 0 0 0 313.0 1115.68 Z' fill='#0B3C41'/>
+<g><title>Plane · Data analysis / reports: Yes</title><rect x='302' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='313.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Planview · Portfolio / program: Yes</title><rect x='326' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planview · Data analysis / reports: Yes</title><rect x='326' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='337.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Wrike · Portfolio / program: Yes</title><rect x='350' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Wrike · Data analysis / reports: Yes</title><rect x='350' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='361.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>OpenProject · Portfolio / program: Yes</title><rect x='374' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='385.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>OpenProject · Data analysis / reports: Partial</title><rect x='374' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='385.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M385.0 1106.32 A4.68 4.68 0 0 0 385.0 1115.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>monday.com · Portfolio / program: Yes</title><rect x='398' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='409.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>monday.com · Data analysis / reports: Not stated</title><rect x='398' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>GanttPRO · Portfolio / program: Yes</title><rect x='422' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>GanttPRO · Data analysis / reports: Yes</title><rect x='422' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='433.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Zoho Projects · Portfolio / program: Yes</title><rect x='446' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Zoho Projects · Data analysis / reports: Yes</title><rect x='446' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='457.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Scoro · Portfolio / program: Not stated</title><rect x='470' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Scoro · Data analysis / reports: Yes</title><rect x='470' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='481.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Microsoft Planner / Project · Portfolio / program: Yes</title><rect x='494' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Microsoft Planner / Project · Data analysis / reports: Yes</title><rect x='494' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='505.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ProjectManager · Portfolio / program: Yes</title><rect x='518' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ProjectManager · Data analysis / reports: Yes</title><rect x='518' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='529.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Stackfield · Portfolio / program: Yes</title><rect x='542' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='553.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Stackfield · Data analysis / reports: Partial</title><rect x='542' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='553.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M553.0 1106.32 A4.68 4.68 0 0 0 553.0 1115.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>awork · Portfolio / program: Partial</title><rect x='566' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<g><title>awork · Data analysis / reports: Partial</title><rect x='566' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
 <circle cx='577.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M577.0 1106.32 A4.68 4.68 0 0 0 577.0 1115.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Teamwork.com · Portfolio / program: Yes</title><rect x='590' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='601.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Teamwork.com · Data analysis / reports: Not stated</title><rect x='590' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>MeisterTask · Portfolio / program: Not stated</title><rect x='614' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>MeisterTask · Data analysis / reports: Yes</title><rect x='614' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='625.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Jira · Portfolio / program: Partial</title><rect x='638' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='649.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M649.0 1106.32 A4.68 4.68 0 0 0 649.0 1115.68 Z' fill='#0B3C41'/>
+<g><title>Jira · Data analysis / reports: Yes</title><rect x='638' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='649.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Paymo · Portfolio / program: Partial</title><rect x='662' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='673.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M673.0 1106.32 A4.68 4.68 0 0 0 673.0 1115.68 Z' fill='#0B3C41'/>
+<g><title>Paymo · Data analysis / reports: Yes</title><rect x='662' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='673.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Notion · Portfolio / program: Not stated</title><rect x='686' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Notion · Data analysis / reports: Partial</title><rect x='686' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='697.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M697.0 1106.32 A4.68 4.68 0 0 0 697.0 1115.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Smartsheet · Portfolio / program: Yes</title><rect x='710' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Smartsheet · Data analysis / reports: Yes</title><rect x='710' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='721.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>factro · Portfolio / program: Partial</title><rect x='734' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<g><title>factro · Data analysis / reports: Partial</title><rect x='734' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
 <circle cx='745.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M745.0 1106.32 A4.68 4.68 0 0 0 745.0 1115.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>ActiveCollab · Portfolio / program: Not stated</title><rect x='758' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>ActiveCollab · Data analysis / reports: Yes</title><rect x='758' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='769.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Planisware · Portfolio / program: Yes</title><rect x='782' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planisware · Data analysis / reports: Yes</title><rect x='782' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='793.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamleader Focus · Portfolio / program: Not stated</title><rect x='806' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Teamleader Focus · Data analysis / reports: Yes</title><rect x='806' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='817.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>PlanRadar · Portfolio / program: Not stated</title><rect x='830' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>PlanRadar · Data analysis / reports: Yes</title><rect x='830' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='841.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Basecamp · Portfolio / program: Partial</title><rect x='854' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<g><title>Basecamp · Data analysis / reports: Partial</title><rect x='854' y='1100' width='22' height='22' rx='4' fill='#8CC6C7'/>
 <circle cx='865.0' cy='1111.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M865.0 1106.32 A4.68 4.68 0 0 0 865.0 1115.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Procore · Portfolio / program: Not stated</title><rect x='878' y='1100' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Procore · Data analysis / reports: Yes</title><rect x='878' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='889.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ProjectLibre · Portfolio / program: Yes</title><rect x='902' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ProjectLibre · Data analysis / reports: Yes</title><rect x='902' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='913.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Oracle Primavera P6 · Portfolio / program: Yes</title><rect x='926' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Oracle Primavera P6 · Data analysis / reports: Yes</title><rect x='926' y='1100' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='937.0' y='1115.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<text x='222' y='1139.0' font-size='11' text-anchor='end' fill='#141D1E'>Dashboards (17)</text>
-<g><title>Asana · Dashboards: Yes</title><rect x='230' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='222' y='1139.0' font-size='11' text-anchor='end' fill='#141D1E'>Portfolio / program (17)</text>
+<g><title>Asana · Portfolio / program: Yes</title><rect x='230' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='241.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ClickUp · Dashboards: Yes</title><rect x='254' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ClickUp · Portfolio / program: Yes</title><rect x='254' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='265.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Celoxis · Dashboards: Yes</title><rect x='278' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Celoxis · Portfolio / program: Yes</title><rect x='278' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='289.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Plane · Dashboards: Yes</title><rect x='302' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='313.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Plane · Portfolio / program: Partial</title><rect x='302' y='1124' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='313.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M313.0 1130.32 A4.68 4.68 0 0 0 313.0 1139.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Planview · Dashboards: Yes</title><rect x='326' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planview · Portfolio / program: Yes</title><rect x='326' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='337.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Wrike · Dashboards: Yes</title><rect x='350' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Wrike · Portfolio / program: Yes</title><rect x='350' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='361.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>OpenProject · Dashboards: Yes</title><rect x='374' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>OpenProject · Portfolio / program: Yes</title><rect x='374' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='385.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>monday.com · Dashboards: Yes</title><rect x='398' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>monday.com · Portfolio / program: Yes</title><rect x='398' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='409.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>GanttPRO · Dashboards: Not stated</title><rect x='422' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>GanttPRO · Portfolio / program: Yes</title><rect x='422' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='433.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Zoho Projects · Dashboards: Yes</title><rect x='446' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Zoho Projects · Portfolio / program: Yes</title><rect x='446' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='457.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Scoro · Dashboards: Yes</title><rect x='470' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='481.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Scoro · Portfolio / program: Not stated</title><rect x='470' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Microsoft Planner / Project · Dashboards: Yes</title><rect x='494' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Microsoft Planner / Project · Portfolio / program: Yes</title><rect x='494' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='505.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ProjectManager · Dashboards: Yes</title><rect x='518' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ProjectManager · Portfolio / program: Yes</title><rect x='518' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='529.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Stackfield · Dashboards: Not stated</title><rect x='542' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Stackfield · Portfolio / program: Yes</title><rect x='542' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='553.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>awork · Dashboards: Not stated</title><rect x='566' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>awork · Portfolio / program: Partial</title><rect x='566' y='1124' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='577.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M577.0 1130.32 A4.68 4.68 0 0 0 577.0 1139.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Teamwork.com · Dashboards: Yes</title><rect x='590' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Teamwork.com · Portfolio / program: Yes</title><rect x='590' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='601.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>MeisterTask · Dashboards: Not stated</title><rect x='614' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>MeisterTask · Portfolio / program: Not stated</title><rect x='614' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Jira · Dashboards: Not stated</title><rect x='638' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Jira · Portfolio / program: Partial</title><rect x='638' y='1124' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='649.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M649.0 1130.32 A4.68 4.68 0 0 0 649.0 1139.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Paymo · Dashboards: Yes</title><rect x='662' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='673.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Paymo · Portfolio / program: Partial</title><rect x='662' y='1124' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='673.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M673.0 1130.32 A4.68 4.68 0 0 0 673.0 1139.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Notion · Dashboards: Partial (DIY: built by the user)</title><rect x='686' y='1124' width='22' height='22' rx='4' fill='#D9ECEC'/>
-<circle cx='697.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5' stroke-dasharray='2 2'/><circle cx='697.0' cy='1135.0' r='1.404' fill='#0B3C41'/>
+<g><title>Notion · Portfolio / program: Not stated</title><rect x='686' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Smartsheet · Dashboards: Not stated</title><rect x='710' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Smartsheet · Portfolio / program: Yes</title><rect x='710' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='721.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>factro · Dashboards: Not stated</title><rect x='734' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>factro · Portfolio / program: Partial</title><rect x='734' y='1124' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='745.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M745.0 1130.32 A4.68 4.68 0 0 0 745.0 1139.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>ActiveCollab · Dashboards: Yes</title><rect x='758' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='769.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>ActiveCollab · Portfolio / program: Not stated</title><rect x='758' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Planisware · Dashboards: Yes</title><rect x='782' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planisware · Portfolio / program: Yes</title><rect x='782' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='793.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamleader Focus · Dashboards: Partial</title><rect x='806' y='1124' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='817.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M817.0 1130.32 A4.68 4.68 0 0 0 817.0 1139.68 Z' fill='#0B3C41'/>
+<g><title>Teamleader Focus · Portfolio / program: Not stated</title><rect x='806' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>PlanRadar · Dashboards: Not stated</title><rect x='830' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>PlanRadar · Portfolio / program: Not stated</title><rect x='830' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Basecamp · Dashboards: Not stated</title><rect x='854' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Basecamp · Portfolio / program: Partial</title><rect x='854' y='1124' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='865.0' cy='1135.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M865.0 1130.32 A4.68 4.68 0 0 0 865.0 1139.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Procore · Dashboards: Not stated</title><rect x='878' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Procore · Portfolio / program: Not stated</title><rect x='878' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ProjectLibre · Dashboards: Yes</title><rect x='902' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ProjectLibre · Portfolio / program: Yes</title><rect x='902' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='913.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Oracle Primavera P6 · Dashboards: Not stated</title><rect x='926' y='1124' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Oracle Primavera P6 · Portfolio / program: Yes</title><rect x='926' y='1124' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='937.0' y='1139.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<text x='222' y='1163.0' font-size='11' text-anchor='end' fill='#141D1E'>Progress assessment (16)</text>
-<g><title>Asana · Progress assessment: Yes</title><rect x='230' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='222' y='1163.0' font-size='11' text-anchor='end' fill='#141D1E'>Dashboards (17)</text>
+<g><title>Asana · Dashboards: Yes</title><rect x='230' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='241.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ClickUp · Progress assessment: Yes</title><rect x='254' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ClickUp · Dashboards: Yes</title><rect x='254' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='265.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Celoxis · Progress assessment: Yes</title><rect x='278' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Celoxis · Dashboards: Yes</title><rect x='278' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='289.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Plane · Progress assessment: Yes</title><rect x='302' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Plane · Dashboards: Yes</title><rect x='302' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='313.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Planview · Progress assessment: Yes</title><rect x='326' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planview · Dashboards: Yes</title><rect x='326' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='337.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Wrike · Progress assessment: Not stated</title><rect x='350' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Wrike · Dashboards: Yes</title><rect x='350' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='361.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>OpenProject · Progress assessment: Yes</title><rect x='374' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>OpenProject · Dashboards: Yes</title><rect x='374' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='385.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>monday.com · Progress assessment: Partial</title><rect x='398' y='1148' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='409.0' cy='1159.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M409.0 1154.32 A4.68 4.68 0 0 0 409.0 1163.68 Z' fill='#0B3C41'/>
+<g><title>monday.com · Dashboards: Yes</title><rect x='398' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='409.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>GanttPRO · Progress assessment: Yes</title><rect x='422' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='433.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>GanttPRO · Dashboards: Not stated</title><rect x='422' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Zoho Projects · Progress assessment: Yes</title><rect x='446' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Zoho Projects · Dashboards: Yes</title><rect x='446' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='457.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Scoro · Progress assessment: Not stated</title><rect x='470' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Scoro · Dashboards: Yes</title><rect x='470' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='481.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Microsoft Planner / Project · Progress assessment: Yes</title><rect x='494' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Microsoft Planner / Project · Dashboards: Yes</title><rect x='494' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='505.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ProjectManager · Progress assessment: Yes</title><rect x='518' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ProjectManager · Dashboards: Yes</title><rect x='518' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='529.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Stackfield · Progress assessment: Not stated</title><rect x='542' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Stackfield · Dashboards: Not stated</title><rect x='542' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>awork · Progress assessment: Not stated</title><rect x='566' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>awork · Dashboards: Not stated</title><rect x='566' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Teamwork.com · Progress assessment: Not stated</title><rect x='590' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Teamwork.com · Dashboards: Yes</title><rect x='590' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='601.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>MeisterTask · Progress assessment: Not stated</title><rect x='614' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>MeisterTask · Dashboards: Not stated</title><rect x='614' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Jira · Progress assessment: Yes</title><rect x='638' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='649.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Jira · Dashboards: Not stated</title><rect x='638' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Paymo · Progress assessment: Not stated</title><rect x='662' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Paymo · Dashboards: Yes</title><rect x='662' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='673.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Notion · Progress assessment: Partial (DIY: built by the user)</title><rect x='686' y='1148' width='22' height='22' rx='4' fill='#D9ECEC'/>
+<g><title>Notion · Dashboards: Partial (DIY: built by the user)</title><rect x='686' y='1148' width='22' height='22' rx='4' fill='#D9ECEC'/>
 <circle cx='697.0' cy='1159.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5' stroke-dasharray='2 2'/><circle cx='697.0' cy='1159.0' r='1.404' fill='#0B3C41'/>
 </g>
-<g><title>Smartsheet · Progress assessment: Partial</title><rect x='710' y='1148' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='721.0' cy='1159.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M721.0 1154.32 A4.68 4.68 0 0 0 721.0 1163.68 Z' fill='#0B3C41'/>
+<g><title>Smartsheet · Dashboards: Not stated</title><rect x='710' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>factro · Progress assessment: Not stated</title><rect x='734' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>factro · Dashboards: Not stated</title><rect x='734' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ActiveCollab · Progress assessment: Not stated</title><rect x='758' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>ActiveCollab · Dashboards: Yes</title><rect x='758' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='769.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Planisware · Progress assessment: Yes</title><rect x='782' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planisware · Dashboards: Yes</title><rect x='782' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='793.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamleader Focus · Progress assessment: Not stated</title><rect x='806' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Teamleader Focus · Dashboards: Partial</title><rect x='806' y='1148' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='817.0' cy='1159.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M817.0 1154.32 A4.68 4.68 0 0 0 817.0 1163.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>PlanRadar · Progress assessment: Partial</title><rect x='830' y='1148' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='841.0' cy='1159.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M841.0 1154.32 A4.68 4.68 0 0 0 841.0 1163.68 Z' fill='#0B3C41'/>
+<g><title>PlanRadar · Dashboards: Not stated</title><rect x='830' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Basecamp · Progress assessment: Yes</title><rect x='854' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='865.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Basecamp · Dashboards: Not stated</title><rect x='854' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Procore · Progress assessment: Yes</title><rect x='878' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='889.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Procore · Dashboards: Not stated</title><rect x='878' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ProjectLibre · Progress assessment: Yes</title><rect x='902' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ProjectLibre · Dashboards: Yes</title><rect x='902' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='913.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Oracle Primavera P6 · Progress assessment: Yes</title><rect x='926' y='1148' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='937.0' y='1163.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Oracle Primavera P6 · Dashboards: Not stated</title><rect x='926' y='1148' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<text x='16' y='1193' font-size='11' font-weight='700' fill='#188D90' letter-spacing='0.5'>CUSTOMIZATION AND AUTOMATION</text><line x1='16' x2='948' y1='1197' y2='1197' stroke='#188D90' stroke-width='0.75'/>
-<text x='222' y='1215.0' font-size='11' text-anchor='end' fill='#141D1E'>Custom fields (21)</text>
-<g><title>Asana · Custom fields: Yes</title><rect x='230' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='241.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<text x='222' y='1187.0' font-size='11' text-anchor='end' fill='#141D1E'>Progress assessment (16)</text>
+<g><title>Asana · Progress assessment: Yes</title><rect x='230' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='241.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ClickUp · Custom fields: Yes</title><rect x='254' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='265.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>ClickUp · Progress assessment: Yes</title><rect x='254' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='265.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Celoxis · Custom fields: Yes</title><rect x='278' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='289.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Celoxis · Progress assessment: Yes</title><rect x='278' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='289.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Plane · Custom fields: Yes</title><rect x='302' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='313.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Plane · Progress assessment: Yes</title><rect x='302' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='313.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Planview · Custom fields: Yes</title><rect x='326' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='337.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Planview · Progress assessment: Yes</title><rect x='326' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='337.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Wrike · Custom fields: Yes</title><rect x='350' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='361.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Wrike · Progress assessment: Not stated</title><rect x='350' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>OpenProject · Custom fields: Yes</title><rect x='374' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='385.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>OpenProject · Progress assessment: Yes</title><rect x='374' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='385.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>monday.com · Custom fields: Yes</title><rect x='398' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='409.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>monday.com · Progress assessment: Partial</title><rect x='398' y='1172' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='409.0' cy='1183.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M409.0 1178.32 A4.68 4.68 0 0 0 409.0 1187.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>GanttPRO · Custom fields: Yes</title><rect x='422' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='433.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>GanttPRO · Progress assessment: Yes</title><rect x='422' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='433.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Zoho Projects · Custom fields: Yes</title><rect x='446' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='457.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Zoho Projects · Progress assessment: Yes</title><rect x='446' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='457.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Scoro · Custom fields: Yes</title><rect x='470' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='481.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Scoro · Progress assessment: Not stated</title><rect x='470' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Microsoft Planner / Project · Custom fields: Yes</title><rect x='494' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='505.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Microsoft Planner / Project · Progress assessment: Yes</title><rect x='494' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='505.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ProjectManager · Custom fields: Not stated</title><rect x='518' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>ProjectManager · Progress assessment: Yes</title><rect x='518' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='529.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Stackfield · Custom fields: Not stated</title><rect x='542' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Stackfield · Progress assessment: Not stated</title><rect x='542' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>awork · Custom fields: Yes</title><rect x='566' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='577.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>awork · Progress assessment: Not stated</title><rect x='566' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Teamwork.com · Custom fields: Yes</title><rect x='590' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='601.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Teamwork.com · Progress assessment: Not stated</title><rect x='590' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>MeisterTask · Custom fields: Yes</title><rect x='614' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='625.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>MeisterTask · Progress assessment: Not stated</title><rect x='614' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Jira · Custom fields: Yes</title><rect x='638' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='649.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Jira · Progress assessment: Yes</title><rect x='638' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='649.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Paymo · Custom fields: Not stated</title><rect x='662' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Paymo · Progress assessment: Not stated</title><rect x='662' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Notion · Custom fields: Yes</title><rect x='686' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='697.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Notion · Progress assessment: Partial (DIY: built by the user)</title><rect x='686' y='1172' width='22' height='22' rx='4' fill='#D9ECEC'/>
+<circle cx='697.0' cy='1183.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5' stroke-dasharray='2 2'/><circle cx='697.0' cy='1183.0' r='1.404' fill='#0B3C41'/>
 </g>
-<g><title>Smartsheet · Custom fields: Not stated</title><rect x='710' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Smartsheet · Progress assessment: Partial</title><rect x='710' y='1172' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='721.0' cy='1183.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M721.0 1178.32 A4.68 4.68 0 0 0 721.0 1187.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>factro · Custom fields: Yes</title><rect x='734' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='745.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>factro · Progress assessment: Not stated</title><rect x='734' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ActiveCollab · Custom fields: Not stated</title><rect x='758' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>ActiveCollab · Progress assessment: Not stated</title><rect x='758' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Planisware · Custom fields: Yes</title><rect x='782' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='793.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Planisware · Progress assessment: Yes</title><rect x='782' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='793.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamleader Focus · Custom fields: Yes</title><rect x='806' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='817.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Teamleader Focus · Progress assessment: Not stated</title><rect x='806' y='1172' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>PlanRadar · Custom fields: Yes</title><rect x='830' y='1200' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='841.0' y='1215.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>PlanRadar · Progress assessment: Partial</title><rect x='830' y='1172' width='22' height='22' rx='4' fill='#8CC6C7'/>
+<circle cx='841.0' cy='1183.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M841.0 1178.32 A4.68 4.68 0 0 0 841.0 1187.68 Z' fill='#0B3C41'/>
 </g>
-<g><title>Basecamp · Custom fields: Not stated</title><rect x='854' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Basecamp · Progress assessment: Yes</title><rect x='854' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='865.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Procore · Custom fields: Not stated</title><rect x='878' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Procore · Progress assessment: Yes</title><rect x='878' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='889.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ProjectLibre · Custom fields: Not stated</title><rect x='902' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>ProjectLibre · Progress assessment: Yes</title><rect x='902' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='913.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Oracle Primavera P6 · Custom fields: Not stated</title><rect x='926' y='1200' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Oracle Primavera P6 · Progress assessment: Yes</title><rect x='926' y='1172' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='937.0' y='1187.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<text x='222' y='1239.0' font-size='11' text-anchor='end' fill='#141D1E'>Automation (18)</text>
-<g><title>Asana · Automation: Yes</title><rect x='230' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='16' y='1217' font-size='11' font-weight='700' fill='#188D90' letter-spacing='0.5'>CUSTOMIZATION</text><line x1='16' x2='948' y1='1221' y2='1221' stroke='#188D90' stroke-width='0.75'/>
+<text x='222' y='1239.0' font-size='11' text-anchor='end' fill='#141D1E'>Custom fields (21)</text>
+<g><title>Asana · Custom fields: Yes</title><rect x='230' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='241.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ClickUp · Automation: Yes</title><rect x='254' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>ClickUp · Custom fields: Yes</title><rect x='254' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='265.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Celoxis · Automation: Yes</title><rect x='278' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Celoxis · Custom fields: Yes</title><rect x='278' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='289.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Plane · Automation: Yes</title><rect x='302' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Plane · Custom fields: Yes</title><rect x='302' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='313.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Planview · Automation: Yes</title><rect x='326' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planview · Custom fields: Yes</title><rect x='326' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='337.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Wrike · Automation: Yes</title><rect x='350' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Wrike · Custom fields: Yes</title><rect x='350' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='361.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>OpenProject · Automation: Not stated</title><rect x='374' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>OpenProject · Custom fields: Yes</title><rect x='374' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='385.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>monday.com · Automation: Yes</title><rect x='398' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>monday.com · Custom fields: Yes</title><rect x='398' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='409.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>GanttPRO · Automation: Partial</title><rect x='422' y='1224' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='433.0' cy='1235.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M433.0 1230.32 A4.68 4.68 0 0 0 433.0 1239.68 Z' fill='#0B3C41'/>
+<g><title>GanttPRO · Custom fields: Yes</title><rect x='422' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='433.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Zoho Projects · Automation: Yes</title><rect x='446' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Zoho Projects · Custom fields: Yes</title><rect x='446' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='457.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Scoro · Automation: Yes</title><rect x='470' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Scoro · Custom fields: Yes</title><rect x='470' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='481.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Microsoft Planner / Project · Automation: Not stated</title><rect x='494' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Microsoft Planner / Project · Custom fields: Yes</title><rect x='494' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='505.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ProjectManager · Automation: Yes</title><rect x='518' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='529.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>ProjectManager · Custom fields: Not stated</title><rect x='518' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Stackfield · Automation: Yes</title><rect x='542' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='553.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Stackfield · Custom fields: Not stated</title><rect x='542' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>awork · Automation: Yes</title><rect x='566' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>awork · Custom fields: Yes</title><rect x='566' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='577.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamwork.com · Automation: Yes</title><rect x='590' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Teamwork.com · Custom fields: Yes</title><rect x='590' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='601.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>MeisterTask · Automation: Yes</title><rect x='614' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>MeisterTask · Custom fields: Yes</title><rect x='614' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='625.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Jira · Automation: Yes</title><rect x='638' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Jira · Custom fields: Yes</title><rect x='638' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='649.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Paymo · Automation: Partial</title><rect x='662' y='1224' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='673.0' cy='1235.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M673.0 1230.32 A4.68 4.68 0 0 0 673.0 1239.68 Z' fill='#0B3C41'/>
+<g><title>Paymo · Custom fields: Not stated</title><rect x='662' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Notion · Automation: Yes</title><rect x='686' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Notion · Custom fields: Yes</title><rect x='686' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='697.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Smartsheet · Automation: Yes</title><rect x='710' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
-<text x='721.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
+<g><title>Smartsheet · Custom fields: Not stated</title><rect x='710' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>factro · Automation: Not stated</title><rect x='734' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>factro · Custom fields: Yes</title><rect x='734' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='745.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>ActiveCollab · Automation: Partial</title><rect x='758' y='1224' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='769.0' cy='1235.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M769.0 1230.32 A4.68 4.68 0 0 0 769.0 1239.68 Z' fill='#0B3C41'/>
+<g><title>ActiveCollab · Custom fields: Not stated</title><rect x='758' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Planisware · Automation: Yes</title><rect x='782' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<g><title>Planisware · Custom fields: Yes</title><rect x='782' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
 <text x='793.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Teamleader Focus · Automation: Not stated</title><rect x='806' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Teamleader Focus · Custom fields: Yes</title><rect x='806' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='817.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>PlanRadar · Automation: Partial</title><rect x='830' y='1224' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='841.0' cy='1235.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M841.0 1230.32 A4.68 4.68 0 0 0 841.0 1239.68 Z' fill='#0B3C41'/>
+<g><title>PlanRadar · Custom fields: Yes</title><rect x='830' y='1224' width='22' height='22' rx='4' fill='#188D90'/>
+<text x='841.0' y='1239.68' font-size='13' text-anchor='middle' fill='#FFFFFF'>✓</text>
 </g>
-<g><title>Basecamp · Automation: Partial</title><rect x='854' y='1224' width='22' height='22' rx='4' fill='#8CC6C7'/>
-<circle cx='865.0' cy='1235.0' r='4.68' fill='none' stroke='#0B3C41' stroke-width='1.5'/><path d='M865.0 1230.32 A4.68 4.68 0 0 0 865.0 1239.68 Z' fill='#0B3C41'/>
+<g><title>Basecamp · Custom fields: Not stated</title><rect x='854' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Procore · Automation: Not stated</title><rect x='878' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Procore · Custom fields: Not stated</title><rect x='878' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>ProjectLibre · Automation: Not stated</title><rect x='902' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>ProjectLibre · Custom fields: Not stated</title><rect x='902' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
-<g><title>Oracle Primavera P6 · Automation: Not stated</title><rect x='926' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
+<g><title>Oracle Primavera P6 · Custom fields: Not stated</title><rect x='926' y='1224' width='22' height='22' rx='4' fill='#F2EFEA'/>
 </g>
 <text x='222' y='1263.0' font-size='11' text-anchor='end' fill='#141D1E'>Custom views (17)</text>
 <g><title>Asana · Custom views: Yes</title><rect x='230' y='1248' width='22' height='22' rx='4' fill='#188D90'/>

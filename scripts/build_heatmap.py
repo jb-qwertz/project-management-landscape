@@ -66,9 +66,8 @@ CAPABILITY_GROUPS = [
     ("Portfolio and reporting", ["portfolio_program", "dashboards", "progress_assessment",
                                  "data_analysis"]),
     ("Collaboration", ["comments_chat", "file_sharing", "guest_access"]),
-    ("Customization and automation", ["custom_fields", "custom_views", "automation",
-                                      "feature_arrangement", "navigation_custom"]),
-    ("AI", ["ai_features", "ai_use", "ai_chat_agents"]),
+    ("Customization", ["custom_fields", "custom_views", "feature_arrangement", "navigation_custom"]),
+    ("AI and automation", ["ai_features", "ai_use", "ai_chat_agents", "automation"]),
     ("Market and pricing", ["reference_customers", "pricing_public", "segment_scale",
                             "ui_languages", "free_plan"]),
 ]
