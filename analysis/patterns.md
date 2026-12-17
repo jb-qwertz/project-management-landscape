@@ -1,6 +1,6 @@
 # Cross-vendor patterns (29 vendors)
 
-As of 2026-12-16. Based on `data/matrix.csv` and the vendor specs in `vendors/`. Segment tables are in [segments.md](segments.md). External evidence (buying signals) follows in `buying-signals.md` (next step).
+As of 2026-12-16. Based on `data/matrix.csv` and the vendor specs in `vendors/`. Segment tables are in [segments.md](segments.md). External evidence is in [buying-signals.md](buying-signals.md).
 
 ![Capability heatmap](capability-heatmap.svg)
 
@@ -58,7 +58,7 @@ Sources: archetype assignment from `data/segments.yaml`; claims from each spec's
 
 ## 3. The most basic features to get project management done
 
-The minimum, derived from the matrix (table stakes in section 1). A mapping to external standards (e.g. PMI) follows with the buying-signals research.
+The minimum, derived from the matrix (table stakes in section 1). External standards (e.g. PMI frameworks) are not mapped here; PMI evidence on complexity is in [buying-signals.md](buying-signals.md).
 
 1. **Tasks with owners, dates and status.** 27 / 1 vendors. High.
 2. **A schedule view: Gantt or timeline with dependencies.** 24 / 4 and 22 / 2. High.
@@ -71,11 +71,23 @@ The minimum, derived from the matrix (table stakes in section 1). A mapping to e
 
 ## 4. The most essential features to win customers
 
-Pending. Needs external evidence (trade press, analyst and review-site coverage, regulation) in `buying-signals.md`, as in the monitoring repo. Matrix counts alone cannot show what buyers pay for.
+Ranked by strength of external evidence. Details and sources in [buying-signals.md](buying-signals.md).
+
+| # | Feature | Why it wins | Evidence | Matrix today (Yes / Partial) | Confidence |
+|---|---|---|---|---|---|
+| 1 | Migration path off retiring tools (imports, MS Project parity, self-hosting) | Project Online retired 2026-09-30; Jira Data Center end of life 2029-03-28 | [E1][E2] | Self-hosting 7 / 0 | High |
+| 2 | AI that does work, with permissions and audit trail | AI is the #1 purchase trigger (55%), but 41% struggle with adoption; many agent projects get cancelled for weak risk controls | [E4][E5][E6] | AI chat/agents 18 / 1; MCP 17 / 4 | Medium |
+| 3 | Security credentials | 71% rank security as critical | [E4] | Certifications 20 / 3; SSO 23 / 0 | Medium |
+| 4 | Data location and sovereignty (EU, esp. DE) | 91% of German firms prefer German providers; 51% rule out US data centres | [E3] | EU hosting 19 / 5 | High |
+| 5 | Portfolio, baselines and hybrid methods for complex projects | 81% see rising complexity; frameworks and PMOs raise success rates; 41% run hybrid methods | [E4][E7] | Portfolio 16 / 6; agile 5 / 5 | High |
+| 6 | Open source / public-sector fit (DE) | openDesk includes OpenProject; Bundeswehr framework contract | [E9][E10] | Open source 3 | High |
+
+**Takeaway:** buyers move when a platform forces them (retirements) or when AI and security promise change. They pay for a safe migration, controllable AI and trusted data location, not for more views. Sovereignty sells in DACH, but the Bitkom gap (91% prefer German, 71% use US) shows preference does not automatically win the deal.
 
 ## 5. Open points and uncertainty
 
 - **Pricing pages rendered by script:** ProjectManager and Zoho Projects prices did not load when read, so "Public pricing" is "Not stated" for them; Planisware and Primavera P6 publish no prices. High.
 - **Customization and collaboration are under-reported:** comments/chat (11 / 2) and file sharing (16) are likely more common than stated, because vendor pages rarely list them. Treat low counts there as "not published", not "missing". Medium.
 - **Company facts:** HQ missing for 10 vendors and founding year for 18; LinkedIn could not be read from the research environment. High.
+- **New vendor added:** Planview (Gartner APMR Leader 2025, [buying-signals.md](buying-signals.md) E8) added on 2026-12-17 ([vendors/planview.md](../vendors/planview.md)). Sections 1–3 and 5 still describe the 29 seed vendors; recount at the next monthly run.
 - **Segment overlaps:** Microsoft Planner / Project (work management + PPM), Primavera P6 (PPM + construction), MeisterTask and OpenProject (each in two segments); bases are listed in `data/segments.yaml`. High.

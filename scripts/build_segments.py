@@ -4,7 +4,8 @@
 Usage: python3 scripts/build_segments.py
 Writes:
   data/segment_matrix.csv       share of members with Yes per segment and capability
-  analysis/segment-heatmap.svg  segments (columns) x capabilities (rows), JBG colours
+  analysis/segment-heatmap.svg  segments (columns) x capabilities (rows, in peer groups), JBG
+                                colours, with a legend of segment members on the right
   analysis/segments.md          generated tables: members, strengths, gaps per segment
 The EU-hosting view is a filter (eu_hosting == yes), shown as an extra column.
 """
@@ -14,7 +15,8 @@ from pathlib import Path
 
 import yaml
 
-from build_heatmap import DARK, DISCLAIMER, INK, LABELS, LIGHT, TEAL, WHITE, load, logo_svg
+from build_heatmap import (DARK, DISCLAIMER, INK, LABELS, LIGHT, TEAL, WHITE, grouped_caps, load,
+                           logo_svg, row_layout)
 
 ROOT = Path(__file__).resolve().parent.parent
 SEGMENTS = ROOT / "data" / "segments.yaml"
@@ -67,20 +69,49 @@ def main():
 
     caps_sorted = sorted(caps, key=lambda c: -sum(r[c] == "yes" for r in rows))
     last_update = max(r["last_verified"] for r in rows)
-    cell_w, cell_h, gap, left, top = 104, 20, 2, 230, 150
-    width = left + len(groups) * (cell_w + gap) + 30
-    height = top + len(caps) * (cell_h + gap) + 80
+    cell_w, cell_h, gap, left, top = 104, 20, 2, 230, 170
+    layout, end_y = row_layout(grouped_caps(rows, caps), top, cell_h + gap, 22)
+    grid_right = left + len(groups) * (cell_w + gap) - gap
+    legend_x, legend_w = grid_right + 28, 300
+    width = legend_x + legend_w + 16
     font = "font-family='Segoe UI, Helvetica, Arial, sans-serif'"
+
+    # Legend: each segment with its vendors, wrapped to the legend width.
+    legend, ly = [], top - 34
+    legend.append(f"<text x='{legend_x}' y='{ly}' font-size='12' font-weight='700' fill='{DARK}'>"
+                  "Segments and their vendors</text>")
+    ly += 22
+    for name, members, _ in groups:
+        legend.append(f"<text x='{legend_x}' y='{ly}' font-size='11' font-weight='600' fill='{TEAL}'>"
+                      f"{escape(name)} (n={len(members)})</text>")
+        ly += 15
+        line = ""
+        for v in sorted(members, key=str.lower):
+            part = f"{line}, {v}" if line else v
+            if len(part) > 50 and line:
+                legend.append(f"<text x='{legend_x}' y='{ly}' font-size='11' fill='{INK}'>"
+                              f"{escape(line)},</text>")
+                ly += 14
+                line = v
+            else:
+                line = part
+        legend.append(f"<text x='{legend_x}' y='{ly}' font-size='11' fill='{INK}'>{escape(line)}</text>")
+        ly += 22
+    height = max(end_y, ly) + 60
+
     out = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{width}' height='{height}' "
            f"viewBox='0 0 {width} {height}' {font}>",
            f"<title>Segment heatmap: {len(groups)} views x {len(caps)} capabilities</title>",
            f"<rect width='100%' height='100%' fill='{WHITE}'/>",
            f"<text x='16' y='26' font-size='16' font-weight='600' fill='{DARK}'>"
            "Project management software: capability coverage by segment</text>",
+           f"<text x='16' y='46' font-size='16' font-weight='600' fill='{DARK}'>"
+           "This is what you can expect from each segment:</text>",
            logo_svg(width),
-           f"<text x='16' y='44' font-size='11' fill='{INK}'>Cell = members with Yes / members. "
-           "Vendors can sit in several segments. Not stated is not No.</text>",
-           f"<text x='16' y='62' font-size='11' fill='{INK}'>Source: research with public "
+           f"<text x='16' y='66' font-size='11' fill='{INK}'>Cell = members with Yes / members. "
+           "Rows clustered in peer groups. Vendors can sit in several segments. "
+           "Not stated is not No.</text>",
+           f"<text x='16' y='84' font-size='11' fill='{INK}'>Source: research with public "
            f"information. Last update: {last_update}.</text>"]
     for j, (name, members, _) in enumerate(groups):
         x = left + j * (cell_w + gap) + cell_w / 2
@@ -96,8 +127,13 @@ def main():
             y = top - 10 - (len(words) - 1 - k) * 13
             out.append(f"<text x='{x}' y='{y}' font-size='11' font-weight='600' text-anchor='middle' "
                        f"fill='{DARK}'>{escape(text)}</text>")
-    for i, c in enumerate(caps_sorted):
-        y = top + i * (cell_h + gap)
+    for kind, y, c in layout:
+        if kind == "group":
+            out.append(f"<text x='16' y='{y + 15}' font-size='11' font-weight='700' fill='{TEAL}' "
+                       f"letter-spacing='0.5'>{escape(c.upper())}</text>"
+                       f"<line x1='16' x2='{grid_right}' y1='{y + 19}' y2='{y + 19}' "
+                       f"stroke='{TEAL}' stroke-width='0.75'/>")
+            continue
         out.append(f"<text x='{left - 8}' y='{y + cell_h / 2 + 4}' font-size='11' text-anchor='end' "
                    f"fill='{INK}'>{escape(LABELS.get(c, c))}</text>")
         for j, (name, members, _) in enumerate(groups):
@@ -109,9 +145,9 @@ def main():
                        f"</title><rect x='{x}' y='{y}' width='{cell_w}' height='{cell_h}' rx='3' "
                        f"fill='{mix(s)}'/><text x='{x + cell_w / 2}' y='{y + cell_h / 2 + 4}' "
                        f"font-size='11' text-anchor='middle' fill='{txt}'>{n}/{len(members)}</text></g>")
-    ly = top + len(caps) * (cell_h + gap) + 26
-    out.append(f"<text x='16' y='{ly}' font-size='11' font-style='italic' fill='{INK}'>"
-               f"{escape(DISCLAIMER)}</text>")
+    out += legend
+    out.append(f"<text x='16' y='{max(end_y, ly) + 26}' font-size='11' font-style='italic' "
+               f"fill='{INK}'>{escape(DISCLAIMER)}</text>")
     out.append("</svg>")
     OUT_SVG.write_text("\n".join(out) + "\n", encoding="utf-8")
 

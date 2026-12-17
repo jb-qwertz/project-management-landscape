@@ -2,9 +2,11 @@
 """Render data/matrix.csv as a capability heatmap (SVG) in JBG brand colours.
 
 Usage: python3 scripts/build_heatmap.py
-Writes analysis/capability-heatmap.svg. Rows = capabilities, sorted by coverage
-(table stakes on top); columns = vendors, sorted by breadth. Each cell carries a
-glyph as well as a colour, so the chart does not rely on colour alone.
+Writes two versions (both maintained):
+  analysis/capability-heatmap.svg          rows sorted by coverage (table stakes on top)
+  analysis/capability-heatmap-grouped.svg  rows clustered in peer groups (CAPABILITY_GROUPS)
+Columns = vendors, sorted by breadth. Each cell carries a glyph as well as a colour,
+so the chart does not rely on colour alone.
 Adapted from the monitoring-landscaping repo (read-only reference).
 """
 import base64
@@ -15,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "matrix.csv"
 OUT = ROOT / "analysis" / "capability-heatmap.svg"
+OUT_GROUPED = ROOT / "analysis" / "capability-heatmap-grouped.svg"
 LOGO = ROOT / "design" / "logo" / "jbg-advisory-logo.png"  # 2354 x 588 px
 META_COLS = ("vendor", "scope_basis", "labels", "last_verified")
 DISCLAIMER = ("The information is being updated as public vendor information evolves. "
@@ -50,6 +53,24 @@ LABELS = {
     "eu_hosting": "EU data hosting", "gdpr": "GDPR", "certifications": "Certifications (ISO, SOC 2, C5)",
     "sso": "SSO",
 }
+# Peer groups of related capabilities (Johannes, 2026-12-17). Inside a group, capabilities are
+# sorted by coverage. Groups are ranked by their most prominent capability (highest Yes count),
+# so e.g. "Self-hosting / on-prem" sits in the top group because "Web / SaaS" leads it.
+CAPABILITY_GROUPS = [
+    ("Planning", ["task_management", "gantt_timeline", "kanban", "dependencies", "milestones",
+                  "agile_scrum"]),
+    ("Hosting, security and compliance", ["web_saas", "sso", "certifications", "eu_hosting", "gdpr",
+                                          "self_hosting"]),
+    ("Interfaces and apps", ["api", "integrations", "mcp", "mobile_app", "desktop_app"]),
+    ("Resources and money", ["resource_capacity", "time_tracking", "budget_costs", "invoicing"]),
+    ("Portfolio and reporting", ["portfolio_program", "dashboards", "progress_assessment",
+                                 "data_analysis"]),
+    ("Collaboration", ["comments_chat", "file_sharing", "guest_access"]),
+    ("Customization", ["custom_fields", "custom_views", "feature_arrangement", "navigation_custom"]),
+    ("AI and automation", ["ai_features", "ai_use", "ai_chat_agents", "automation"]),
+    ("Market and pricing", ["reference_customers", "pricing_public", "segment_scale",
+                            "ui_languages", "free_plan"]),
+]
 # DIY counts less than native "partial" (agreed rating rule: DIY must not look capable).
 SCORE = {"yes": 1.0, "partial": 0.5, "partial_diy": 0.25, "no": 0.0, "not_stated": 0.0}
 
@@ -81,15 +102,57 @@ def load():
     return rows, caps
 
 
+def coverage_key(rows, c):
+    """Sort key: most Yes first, then most Partial."""
+    return (-sum(r[c] == "yes" for r in rows), -sum(r[c] == "partial" for r in rows))
+
+
+def grouped_caps(rows, caps):
+    """Peer groups in rank order: [(group name, [capabilities sorted by coverage])]."""
+    grouped = [c for _, members in CAPABILITY_GROUPS for c in members]
+    if sorted(grouped) != sorted(caps):
+        raise SystemExit(f"CAPABILITY_GROUPS out of sync with matrix: "
+                         f"{sorted(set(grouped) ^ set(caps))}")
+    groups = [(name, sorted(members, key=lambda c: coverage_key(rows, c)))
+              for name, members in CAPABILITY_GROUPS]
+    return sorted(groups, key=lambda g: coverage_key(rows, g[1][0]))
+
+
+def row_layout(groups, top, pitch, header):
+    """Y positions: [(kind, y, payload)] with kind "group" (label) or "cap"; returns rows, end y."""
+    out, y = [], top
+    for name, members in groups:
+        out.append(("group", y, name))
+        y += header
+        for c in members:
+            out.append(("cap", y, c))
+            y += pitch
+        y += 6
+    return out, y
+
+
 def main():
     rows, caps = load()
-    caps.sort(key=lambda c: (-sum(r[c] == "yes" for r in rows), -sum(r[c] == "partial" for r in rows)))
+    caps.sort(key=lambda c: coverage_key(rows, c))
     rows.sort(key=lambda r: (-sum(SCORE[r[c]] for c in caps), r["vendor"].lower()))
+    render(rows, [(None, caps)], OUT,
+           "Rows sorted by coverage (table stakes on top). Columns sorted by breadth. Not stated is not No.")
+    render(rows, grouped_caps(rows, caps), OUT_GROUPED,
+           "Rows clustered in peer groups; groups ranked by their most common capability. "
+           "Columns sorted by breadth. Not stated is not No.")
+
+
+def render(rows, groups, out_path, subtitle):
+    caps = [c for _, members in groups for c in members]
 
     last_update = max(r["last_verified"] for r in rows)  # ISO dates sort as text
     cell, gap, left, top = 22, 2, 230, 190
+    header = 22 if groups[0][0] else 0
+    layout, end_y = (row_layout(groups, top, cell + gap, header) if header
+                     else ([("cap", top + i * (cell + gap), c) for i, c in enumerate(caps)],
+                           top + len(caps) * (cell + gap)))
     width = left + len(rows) * (cell + gap) + 60
-    height = top + len(caps) * (cell + gap) + 100
+    height = end_y + 100
     font = "font-family='Segoe UI, Helvetica, Arial, sans-serif'"
     out = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{width}' height='{height}' "
            f"viewBox='0 0 {width} {height}' {font}>",
@@ -98,16 +161,20 @@ def main():
            f"<text x='16' y='26' font-size='16' font-weight='600' fill='{DARK}'>"
            f"Project management software: capability coverage, {len(rows)} vendors</text>",
            logo_svg(width),
-           f"<text x='16' y='44' font-size='11' fill='{INK}'>Rows sorted by coverage "
-           "(table stakes on top). Columns sorted by breadth. Not stated is not No.</text>",
+           f"<text x='16' y='44' font-size='11' fill='{INK}'>{escape(subtitle)}</text>",
            f"<text x='16' y='62' font-size='11' fill='{INK}'>Source: research with public "
            f"information. Last update: {last_update}.</text>"]
     for j, r in enumerate(rows):
         x = left + j * (cell + gap) + cell / 2
         out.append(f"<text x='{x}' y='{top - 8}' font-size='11' fill='{INK}' "
                    f"transform='rotate(-55 {x} {top - 8})'>{escape(r['vendor'])}</text>")
-    for i, c in enumerate(caps):
-        y = top + i * (cell + gap)
+    for kind, y, c in layout:
+        if kind == "group":
+            out.append(f"<text x='16' y='{y + 15}' font-size='11' font-weight='700' fill='{TEAL}' "
+                       f"letter-spacing='0.5'>{escape(c.upper())}</text>"
+                       f"<line x1='16' x2='{left + len(rows) * (cell + gap) - gap}' y1='{y + 19}' "
+                       f"y2='{y + 19}' stroke='{TEAL}' stroke-width='0.75'/>")
+            continue
         n_yes = sum(r[c] == "yes" for r in rows)
         out.append(f"<text x='{left - 8}' y='{y + cell / 2 + 4}' font-size='11' text-anchor='end' "
                    f"fill='{INK}'>{escape(LABELS.get(c, c))} ({n_yes})</text>")
@@ -119,7 +186,7 @@ def main():
             if glyph:
                 out.append(glyph_svg(x + cell / 2, y + cell / 2, glyph, gcol, 13))
             out.append("</g>")
-    ly = top + len(caps) * (cell + gap) + 24
+    ly = end_y + 24
     lx = 16
     for fill, glyph, gcol, label in STYLE.values():
         out.append(f"<rect x='{lx}' y='{ly}' width='18' height='18' rx='4' fill='{fill}' "
@@ -133,9 +200,9 @@ def main():
     out.append(f"<text x='16' y='{ly + 60}' font-size='11' font-style='italic' fill='{INK}'>"
                f"{escape(DISCLAIMER)}</text>")
     out.append("</svg>")
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text("\n".join(out) + "\n", encoding="utf-8")
-    print(f"Wrote {OUT.relative_to(ROOT)}")
+    out_path.parent.mkdir(exist_ok=True)
+    out_path.write_text("\n".join(out) + "\n", encoding="utf-8")
+    print(f"Wrote {out_path.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
