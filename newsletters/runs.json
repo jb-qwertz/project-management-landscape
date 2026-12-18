@@ -1,0 +1,451 @@
+{
+ "runs": [
+  {
+   "edition": "2026-Q4",
+   "from": "2026-10-01",
+   "to": "2026-12-18",
+   "coverage": {
+    "asana": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-10",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-10 on were visible; 2026-10-01 to 2026-12-10 check by hand"
+     }
+    },
+    "openproject": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-13",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-13 on were visible; 2026-10-01 to 2026-12-13 check by hand"
+     }
+    },
+    "notion": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-09",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-09 on were visible; 2026-10-01 to 2026-12-09 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "plane": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-02",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-02 on were visible; 2026-10-01 to 2026-12-02 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "clickup": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-15",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-15 on were visible; 2026-10-01 to 2026-12-15 check by hand"
+     }
+    },
+    "monday": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-10",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-10 on were visible; 2026-10-01 to 2026-12-10 check by hand"
+     }
+    },
+    "microsoft-planner-project": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "status": "none",
+      "note": "LinkedIn: only the Microsoft corporate page, which is not product-specific"
+     }
+    },
+    "primavera-p6": {
+     "web": {
+      "status": "none"
+     },
+     "linkedin": {
+      "status": "none",
+      "note": "No Primavera newsroom: the Oracle corporate newsroom (JavaScript, too slow to fetch) is searched by hand for Primavera; LinkedIn only the Oracle corporate page"
+     }
+    },
+    "smartsheet": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-05",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-05 on were visible; 2026-10-01 to 2026-12-05 check by hand"
+     }
+    },
+    "wrike": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-08",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-08 on were visible; 2026-10-01 to 2026-12-08 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "procore": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-02",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-02 on were visible; 2026-10-01 to 2026-12-02 check by hand"
+     }
+    },
+    "jira": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-10",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-10 on were visible; 2026-10-01 to 2026-12-10 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "celoxis": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "scoro": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-08",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-08 on were visible; 2026-10-01 to 2026-12-08 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "teamleader-focus": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-11-20",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-11-20 on were visible; 2026-10-01 to 2026-11-20 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "paymo": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     }
+    },
+    "factro": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "stackfield": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-11-12",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-11-12 on were visible; 2026-10-01 to 2026-11-12 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "zoho-projects": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "status": "none",
+      "note": "LinkedIn: the Zoho Projects homepage links no company page"
+     }
+    },
+    "planisware": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-04",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-04 on were visible; 2026-10-01 to 2026-12-04 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "projectlibre": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-12-15",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-12-15 on were visible; 2026-10-01 to 2026-12-15 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "teamwork": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-11-24",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-11-24 on were visible; 2026-10-01 to 2026-11-24 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "awork": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-11-13",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-11-13 on were visible; 2026-10-01 to 2026-11-13 check by hand"
+     }
+    },
+    "activecollab": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "meistertask": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-11-26",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-11-26 on were visible; 2026-10-01 to 2026-11-26 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "ganttpro": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-10-09",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-10-09 on were visible; 2026-10-01 to 2026-10-09 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "projectmanager": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "status": "none",
+      "note": "LinkedIn: the homepage links no company page"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "basecamp": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "status": "none",
+      "note": "LinkedIn: the homepage links no company page"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "planradar": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-11-27",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-11-27 on were visible; 2026-10-01 to 2026-11-27 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    },
+    "planview": {
+     "web": {
+      "from": "2026-10-01",
+      "until": "2026-12-18",
+      "status": "ok"
+     },
+     "linkedin": {
+      "from": "2026-11-23",
+      "until": "2026-12-18",
+      "status": "gap",
+      "note": "only posts from 2026-11-23 on were visible; 2026-10-01 to 2026-11-23 check by hand"
+     },
+     "manual": {
+      "status": "none"
+     }
+    }
+   },
+   "milestones": [
+    {
+     "date": "2026-12-18",
+     "from": "2026-10-01",
+     "to": "2026-12-18",
+     "test": true,
+     "note": "Test run while building the workflow (2026-12-18); the run on 2027-01-01 continues from here"
+    }
+   ]
+  }
+ ]
+}

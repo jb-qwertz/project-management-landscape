@@ -1,0 +1,119 @@
+# Quarterly update sources per vendor (used by scripts/updates.py fetch). Set up 2026-12-18.
+# news: listing pages (newsroom, press, what's new, changelog, blog) whose article links are tracked.
+#   All taken from the vendor's own website (homepage navigation or footer), checked 2026-12-18.
+# linkedin: company page slug as linked from the vendor's own homepage (public, logged-out view). Where the homepage
+#   links a numeric id (login only), the public slug whose page carries the vendor's name.
+#   null = the homepage links no product-specific company page (see note).
+# render: true = page needs a headless browser (JavaScript-built content).
+# article_pattern: regex an article URL path must match (for listings with noisy links).
+# manual: single pages that list updates without article links (release notes on one page). Not fetched:
+#   checked by hand in every run and added with `updates.py add --source manual`.
+# note: why a source is missing or limited.
+# Vendor email newsletters: paused (docs/newsletter.md, 2026-12-17).
+asana:
+  news: ["https://asana.com/inside-asana/product", "https://asana.com/inside-asana/company"]
+  article_pattern: "^/inside-asana/[a-z0-9]+(-[a-z0-9]+){2,}$"
+  manual: ["https://asana.com/whats-new"]
+  linkedin: asana
+openproject:
+  news: ["https://www.openproject.org/blog/", "https://www.openproject.org/press/"]
+  manual: ["https://www.openproject.org/docs/release-notes/"]
+  linkedin: openproject
+notion:
+  news: ["https://www.notion.com/releases"]
+  linkedin: notionhq
+plane:
+  news: ["https://plane.so/changelog"]
+  linkedin: planepowers
+clickup:
+  news: ["https://clickup.com/news", "https://clickup.com/press"]
+  manual: ["https://feedback.clickup.com/changelog"]
+  linkedin: clickup-app  # homepage links id 12949663 (login only); public page "ClickUp" checked 2026-12-18
+monday:
+  news: ["https://monday.com/newsroom"]
+  manual: ["https://monday.com/whats-new"]
+  linkedin: mondaydotcom  # homepage links id 2525169 (login only); public page "monday.com" checked 2026-12-18
+microsoft-planner-project:
+  news: ["https://techcommunity.microsoft.com/category/planner/blog/plannerblog"]
+  manual: ["https://support.microsoft.com/planner/whats-new-in-microsoft-planner"]
+  linkedin: null
+  note: "LinkedIn: only the Microsoft corporate page, which is not product-specific"
+primavera-p6:
+  news: []
+  manual: ["https://www.oracle.com/news/"]
+  linkedin: null
+  note: "No Primavera newsroom: the Oracle corporate newsroom (JavaScript, too slow to fetch) is searched by hand for Primavera; LinkedIn only the Oracle corporate page"
+smartsheet:
+  news: ["https://www.smartsheet.com/content-center/news"]
+  manual: ["https://www.smartsheet.com/content-center/product-news/release-notes"]
+  linkedin: smartsheet-com
+wrike:
+  news: ["https://www.wrike.com/newsroom/"]
+  linkedin: wrike
+procore:
+  news: ["https://www.procore.com/press"]
+  manual: ["https://www.procore.com/whats-new"]
+  linkedin: procore-technologies
+jira:
+  news: ["https://www.atlassian.com/blog/app/jira", "https://www.atlassian.com/blog/company-news"]
+  linkedin: atlassian
+celoxis:
+  news: ["https://www.celoxis.com/blog"]
+  linkedin: celoxis
+scoro:
+  news: ["https://www.scoro.com/blog/category/version-updates/"]
+  linkedin: scoro-software
+teamleader-focus:
+  news: ["https://www.teamleader.eu/blog"]
+  linkedin: teamleader
+paymo:
+  news: ["https://www.paymoapp.com/blog/category/product-updates/"]
+  manual: ["https://www.paymoapp.com/changelog/"]
+  linkedin: paymo
+factro:
+  news: ["https://www.factro.de/presse/", "https://www.factro.de/blog/"]
+  linkedin: factro
+stackfield:
+  news: ["https://www.stackfield.com/blog"]
+  linkedin: stackfield
+zoho-projects:
+  news: ["https://www.zoho.com/blog/projects/"]
+  manual: ["https://www.zoho.com/projects/whats-new.html"]
+  linkedin: null
+  note: "LinkedIn: the Zoho Projects homepage links no company page"
+planisware:
+  news: ["https://planisware.com/resources/resource-centre/corporate-news"]
+  linkedin: planisware
+projectlibre:
+  news: ["https://projectlibre.com/blogs/"]
+  linkedin: projectlibre
+teamwork:
+  news: ["https://www.teamwork.com/about/press/"]
+  linkedin: teamwork-com
+awork:
+  news: ["https://www.awork.com/press"]
+  manual: ["https://support.awork.com/en/articles/release-history-IqPGQJsPQFeC"]
+  linkedin: awork-com
+activecollab:
+  news: ["https://activecollab.com/whats-new"]
+  linkedin: activecollab
+meistertask:
+  news: ["https://www.meistertask.com/pages/updates"]
+  linkedin: meisterlabs-gmbh
+ganttpro:
+  news: ["https://ganttpro.com/product-updates/"]
+  linkedin: ganttpro  # homepage links id 16155264 (login only); public page "GanttPRO" checked 2026-12-18
+projectmanager:
+  news: ["https://www.projectmanager.com/blog"]
+  linkedin: null
+  note: "LinkedIn: the homepage links no company page"
+basecamp:
+  news: ["https://basecamp.com/updates"]
+  linkedin: null
+  note: "LinkedIn: the homepage links no company page"
+planradar:
+  news: ["https://www.planradar.com/press/"]
+  linkedin: planradar
+planview:
+  news: ["https://newsroom.planview.com/"]
+  linkedin: planview

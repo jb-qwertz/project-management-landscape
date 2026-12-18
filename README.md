@@ -19,6 +19,10 @@ Structure and workflow follow the monitoring landscape (`jb-qwertz/monitoring-la
 | `analysis/segments.md` | Segment views (generated): members, strengths, gaps |
 | `analysis/*.svg` | Capability heatmap in two maintained versions, sorted by coverage and clustered in capability peer groups (`scripts/build_heatmap.py`), and segment heatmap with peer groups and a segment legend (`scripts/build_segments.py`), in JBG colours |
 | `docs/newsletter.md` | Quarterly external newsletter "Project Management Software": decisions and open items |
+| `docs/quarterly-update.md` | Runbook of the quarterly research run and the HubSpot drafts |
+| `data/sources.yaml` | News listing pages and LinkedIn pages per vendor, for `scripts/updates.py fetch` |
+| `data/updates.jsonl` | Update ledger: every vendor news item found, with source and review status |
+| `newsletters/` | Per edition (`YYYY-Qn`): research window and coverage (`runs.json`), progress, candidates, picks, draft ids |
 | `design/logo/` | JBG advisory logo used in the charts |
 | `CHANGELOG.md` | What changed in which spec, per month |
 
@@ -26,7 +30,7 @@ Structure and workflow follow the monitoring landscape (`jb-qwertz/monitoring-la
 
 1. **Research:** vendor specs and feature matrix (pilot: Asana, OpenProject, Notion, Plane; then the rest of the seed list).
 2. **Analysis:** cross-vendor patterns, buying signals, capability heatmap.
-3. **Newsletter:** monthly update, similar to the monitoring landscape newsletter; then a monthly recurring workflow.
+3. **Newsletter:** quarterly update, similar to the monitoring landscape newsletter, with a quarterly research run (`docs/quarterly-update.md`).
 4. **Chooser:** helps users pick a vendor for their needs (likely a chatbot on platform.jbgai.com).
 
 ## Scope

@@ -20,5 +20,5 @@ Quarterly newsletter for external subscribers, built from public vendor news on 
 
 ## Open items
 
-- Research runbook (`docs/quarterly-update.md`), update ledger and scripts (adapted from the monitoring repo's `updates.py` and `hubspot_draft.py`).
+- Research runbook, ledger and scripts: done 2026-12-18 (`docs/quarterly-update.md`, `scripts/updates.py`, `scripts/hubspot_draft.py`). A test fetch on 2026-12-18 recorded Q4 2026 items up to that day; the run on 2027-01-01 continues from there.
 - Picks page and relevance score for the quarterly selection.
