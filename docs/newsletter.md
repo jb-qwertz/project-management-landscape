@@ -16,9 +16,9 @@ Quarterly newsletter for external subscribers, built from public vendor news on 
 | 2026-12-17 | Blog: each issue also becomes an article in the existing blog "Bring your data to life", titled "Project Management Software Q<n> YYYY" (quarter covered). |
 | 2026-12-17 | Email master "Newsletter EN: PM template": Claude copies the "Newsletter EN: RE Ops template" and changes name, tagline and tag legend; design unchanged. Each issue copies the master; the master is never edited per issue. |
 | 2026-12-17 | The email never mentions GitHub, the repo, PRs or internal file paths. Summaries are our own words with links; no copied vendor text. |
+| 2026-12-18 | Welcome email "Newsletter EN: PM welcome" (HubSpot email 542113315031, draft) for form sign-ups: copy of the master with a small capability heatmap (`analysis/capability-heatmap-email.png`, nine capability groups) right above Highlights, 3 highlights and 7 updates from Q4 2026, no links in the items. Built by `scripts/hubspot_welcome.py`; sources are kept in the script. |
 
 ## Open items
 
-- Email master: needs the HubSpot service key (cloud environment "Default"); not built yet.
 - Research runbook (`docs/quarterly-update.md`), update ledger and scripts (adapted from the monitoring repo's `updates.py` and `hubspot_draft.py`).
 - Picks page and relevance score for the quarterly selection.
