@@ -14,9 +14,11 @@ Statuses: new (not reviewed) | highlight | minor | skip | baseline (existed befo
   python3 scripts/updates.py list [--status new] [--quarter 2026-Q4]   # items to review (in that run's window)
   python3 scripts/updates.py review decisions.json          # {"<id>": {"status": "highlight", "summary": "...", ...}}
   python3 scripts/updates.py apply-specs --quarter 2026-Q4  # highlights -> vendor "recent updates" + sources + CHANGELOG
-  python3 scripts/updates.py candidates --quarter 2026-Q4   # newsletters/2026-Q4.candidates.json; closes the window
+  python3 scripts/updates.py candidates --quarter 2026-Q4   # ranks and filters: 50-item shortlist for Johannes's review
+                                                            # (newsletters/2026-Q4.candidates.json) and the rest as
+                                                            # newsletters/2026-Q4.backup.md; closes the window
                                                             # (--preview: print only, window stays open)
-  python3 scripts/updates.py picks --quarter 2026-Q4        # newsletters/2026-Q4.picks.json: suggested picks to edit
+  python3 scripts/updates.py picks --quarter 2026-Q4        # newsletters/2026-Q4.picks.json: suggested 12 of the 50
   python3 scripts/updates.py milestone --quarter 2026-Q4    # per vendor and channel: span checked so far (resume point)
   python3 scripts/updates.py resume --quarter 2026-Q4       # where the next session starts
 
@@ -27,6 +29,9 @@ the first day of the new window). The first edition starts on the first day of i
 
 Review keys in decisions.json (docs/quarterly-update.md, step 4):
   "status": highlight | minor | skip; "summary": max. 20 words, English, our own words;
+  "line": max. 10 words, our own words (back-up file); "user_facing": true | false, the hard filter: does the change or
+    news affect customers and users directly? (not thought leadership, not internal operational shifts);
+  "event_date": YYYY-MM-DD for webinars (only webinars on or after the issue date reach the shortlist);
   "type": software | service | company | webinar | case-study | others (chosen by what the update is about;
     "others" = events, articles, awards, hiring and anything else the content rules keep out of the newsletter:
     blog article only);
@@ -34,6 +39,11 @@ Review keys in decisions.json (docs/quarterly-update.md, step 4):
   "headline": max. 8 words, no vendor name; "blurb": one or two sentences, max. 45 words, our own words
     (defaults to "summary"); "top": true = suggested for Highlights (up to 3);
   "impact": 3 = new product, major release or big market move; 2 = feature, integration, partnership; 1 = small.
+
+Ranking (Johannes, 2026-12-19): hard filter (user_facing, a newsletter category, upcoming webinars), then a score of
+0-100 (impact 50/30/0, official vendor source 15, suggested highlight 15, vendor not in the previous issue 10, last four
+weeks of the window 10), then a shortlist of 50 by category quota: product (software, service) 25, company 15,
+webinar 5, case study 5; max. 3 per vendor; a category with fewer items leaves its slots to the best of the rest.
 """
 import argparse
 import concurrent.futures
@@ -64,7 +74,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 MAX_ARTICLES_PER_LISTING = 20
 REVIEWED = ("highlight", "minor", "skip")
 TYPES = ("software", "service", "company", "webinar", "case-study", "others")  # "Type" tag; others = blog only
-REVIEW_KEYS = ("status", "summary", "date", "headline", "blurb", "top", "segments", "type", "impact")
+REVIEW_KEYS = ("status", "summary", "line", "date", "event_date", "user_facing", "headline", "blurb", "top", "segments", "type", "impact")
 SOURCES = ("web", "linkedin", "manual", "newsletter")
 FORCE_BASELINE = False  # --baseline-undated: treat undated links as old (after changing a listing's source settings)
 
@@ -350,6 +360,8 @@ def cmd_review(args):
             assert set(d.get("segments", [])) <= set(segs) and len(d.get("segments", [])) <= 2, d
             assert d.get("type", "software") in TYPES, d
             assert d.get("impact", 2) in (1, 2, 3), d
+            assert len((d.get("line") or "").split()) <= 10, d
+            assert d.get("user_facing", True) in (True, False), d
             r.update({k: v for k, v in d.items() if k in REVIEW_KEYS})
     save_ledger(rows)
     if decisions:
@@ -625,8 +637,22 @@ def cmd_apply_specs(args):
         path.write_text(text, encoding="utf-8")
 
 
+# ---------- ranking and shortlist (Johannes, 2026-12-19) ----------
+
+CATEGORY = {"software": "product", "service": "product", "company": "company", "webinar": "webinar", "case-study": "case-study"}
+QUOTA = {"product": 25, "company": 15, "webinar": 5, "case-study": 5}  # 50 / 30 / 10 / 10 % of the shortlist
+SHORTLIST = sum(QUOTA.values())  # Johannes reviews at most 50 headlines
+VENDOR_CAP = 3  # items per vendor in the shortlist
+PICK_MIX = {"product": 6, "company": 4, "webinar": 1, "case-study": 1}  # suggested newsletter selection (10-15 items)
+PICK_VENDOR_CAP = 2
+
+
+def category(r):
+    return CATEGORY.get(r.get("type"))
+
+
 def in_newsletter(r):
-    return r.get("type") in TYPES and r["type"] != "others"
+    return category(r) is not None
 
 
 def tag_order(r):
@@ -644,14 +670,80 @@ def impact_of(r):
     return 3 if r.get("status") == "highlight" or r.get("top") else 2
 
 
+def eligible(r, q):
+    """Hard filter for the shortlist: a change or news item that affects customers and users directly (review key
+    user_facing), in one of the four categories, and for webinars: taking place on or after the issue date."""
+    if not r.get("user_facing"):
+        return False, "not user-facing"
+    if not category(r):
+        return False, "type others"
+    if r["type"] == "webinar" and (r.get("event_date") or "") < issue_date(q).isoformat():
+        return False, "webinar before the issue date" if r.get("event_date") else "webinar without event_date"
+    return True, ""
+
+
+def score(r, w, prev_vendors):
+    """Relevance 0-100 inside a category, with the reasons (adapted from the monitoring picks page)."""
+    parts = [({3: 50, 2: 30}.get(impact_of(r), 0), f"impact {impact_of(r)}")]
+    if r["source"] != "linkedin":
+        parts.append((15, "official vendor source"))
+    if r.get("top"):
+        parts.append((15, "suggested highlight"))
+    if r["vendor"] not in prev_vendors:
+        parts.append((10, "vendor not in the previous issue"))
+    if day_of(r) >= (dt.date.fromisoformat(w["to"]) - dt.timedelta(days=28)).isoformat():
+        parts.append((10, "last four weeks of the window"))
+    return sum(p for p, _ in parts), [why for p, why in parts if p]
+
+
+def previous_issue_vendors(q):
+    """Vendor slugs picked for the previous issue (latest earlier edition with a picks file)."""
+    for f in sorted((ROOT / "newsletters").glob("*.picks.json"), reverse=True):
+        ed = f.name.split(".")[0]
+        if ed < q:
+            return {p.get("slug") for p in json.loads(f.read_text(encoding="utf-8")).get("picked", {}).values()}
+    return set()
+
+
+def select_shortlist(rows):
+    """Best items per category up to its quota, at most VENDOR_CAP per vendor; free slots of a short category go to
+    the best remaining eligible items of any category. `rows` are eligible items with a `score`."""
+    chosen, per_vendor = [], {}
+
+    def take(r):
+        chosen.append(r)
+        per_vendor[r["vendor"]] = per_vendor.get(r["vendor"], 0) + 1
+
+    ranked = sorted(rows, key=lambda r: (-r["score"], r.get("date") or ""))
+    for cat, n in QUOTA.items():
+        for r in [r for r in ranked if category(r) == cat]:
+            if sum(category(c) == cat for c in chosen) >= n:
+                break
+            if per_vendor.get(r["vendor"], 0) < VENDOR_CAP:
+                take(r)
+    for r in ranked:
+        if len(chosen) >= SHORTLIST:
+            break
+        if r not in chosen and per_vendor.get(r["vendor"], 0) < VENDOR_CAP:
+            take(r)
+    return chosen
+
+
+def ten_words(r):
+    """The back-up line: the review's `line` (max. 10 words)."""
+    return r.get("line") or ""
+
+
 def cmd_candidates(args):
-    """Reviewed items of the window not offered in an earlier edition or in the previous issue's blog article:
-    newsletter items first (suggested highlights, then by segment and type), then the blog-only rest ("others")."""
+    """Reviewed items of the window not offered in an earlier edition or in the previous issue's blog article, ranked:
+    hard filter (user-facing, four categories, upcoming webinars), score, then the 50-item shortlist by category quota.
+    Writes newsletters/<q>.candidates.json (shortlist first) and newsletters/<q>.backup.md (every other item in one
+    line of max. 10 words with its source link)."""
     names = name_map()
     offered = {it["id"] for f in (ROOT / "newsletters").glob("*.candidates.json") if f.name < f"{args.quarter}.candidates.json"
                for it in json.loads(f.read_text(encoding="utf-8"))["items"]}
     w = run_window(args.quarter)
-    rows = [r for r in load_ledger() if in_window(r, w) and r["status"] in ("highlight", "minor") and r["id"] not in offered]
+    rows = [dict(r) for r in load_ledger() if in_window(r, w) and r["status"] in ("highlight", "minor") and r["id"] not in offered]
     earlier = [r for r in load_runs() if r["edition"] < args.quarter]
     issue = None
     if earlier and not args.no_dedupe:
@@ -671,39 +763,88 @@ def cmd_candidates(args):
                     print(f"check (similar item in {issue['name']}): {r['id']} {mine!r} ~ {h!r}")
         w = {**w, "deduped_against": issue["url"], "left_out": [r["id"] for r in dupes]}
     segs = set(segment_ids())
-    missing = [r["id"] for r in rows if r.get("type") not in TYPES or not (1 <= len(r.get("segments") or []) <= 2 and set(r["segments"]) <= segs)
-               or (in_newsletter(r) and not r.get("headline")) or not r.get("url")]
-    if missing:
-        sys.exit(f"type, segments, headline or source link missing for: {', '.join(missing)}")
-    rows.sort(key=lambda r: (not in_newsletter(r), not r.get("top"), tag_order(r), names[r["vendor"]].lower(), r.get("date") or ""))
+    prev = previous_issue_vendors(args.quarter)
+    bad = []
+    for r in rows:
+        r["eligible"], r["why_not"] = eligible(r, args.quarter)
+        r["score"], r["reasons"] = score(r, w, prev)
+        if r.get("type") not in TYPES or "user_facing" not in r or not r.get("url") or len(ten_words(r).split()) > 10:
+            bad.append(r["id"])
+        elif r["eligible"] and not (r.get("headline") and 1 <= len(r.get("segments") or []) <= 2 and set(r["segments"]) <= segs):
+            bad.append(r["id"])
+    if bad:
+        sys.exit("review incomplete (type, user_facing, a 'line' of max. 10 words, source link; for user-facing items also "
+                 f"headline and 1-2 segments): {', '.join(bad)}")
+    short = select_shortlist([r for r in rows if r["eligible"]])
+    ids = {r["id"] for r in short}
+    for r in rows:
+        r["shortlist"] = r["id"] in ids
+    order = list(QUOTA)
+    rows.sort(key=lambda r: (not r["shortlist"], order.index(category(r)) if category(r) else len(order), -r["score"], names[r["vendor"]].lower()))
+    count = {c: sum(category(r) == c for r in short) for c in QUOTA}
     if args.preview:
-        for r in rows:
-            print(f"[{r['type']}{', top' if r.get('top') else ''}] {names[r['vendor']]}: {r.get('headline') or r['summary']}  ({r.get('date')}, {r['source']}) {r.get('url') or ''}")
-        print(f"preview: {sum(in_newsletter(r) for r in rows)} newsletter items, {sum(not in_newsletter(r) for r in rows)} blog only")
+        for r in short:
+            print(f"{r['score']:3} [{category(r)}] {names[r['vendor']]}: {r.get('headline')}  ({r.get('date')}, {r['source']})")
+        print(f"preview: shortlist {len(short)} of {len(rows)} ({count}); {sum(not r['eligible'] for r in rows)} filtered out")
         return
     save_runs([x for x in load_runs() if x["edition"] != args.quarter] + [{**w, "final": True}])  # closes the window
     out = ROOT / "newsletters" / f"{args.quarter}.candidates.json"
-    out.write_text(json.dumps({"quarter": args.quarter, "items": [
-        {"id": r["id"], "vendor": names[r["vendor"]], "newsletter": in_newsletter(r), "top": bool(r.get("top")),
-         "segments": r["segments"], "type": r["type"], "impact": impact_of(r),
-         "headline": r.get("headline") or r["summary"], "blurb": r.get("blurb") or r["summary"], "date": r.get("date"),
-         "source": {"web": "Website", "linkedin": "LinkedIn", "manual": "Release notes", "newsletter": "Newsletter"}[r["source"]],
-         "url": r.get("url")} for r in rows]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"wrote {out.relative_to(ROOT)}: {sum(in_newsletter(r) for r in rows)} newsletter items, "
-          f"{sum(not in_newsletter(r) for r in rows)} blog only")
+    src = {"web": "Website", "linkedin": "LinkedIn", "manual": "Release notes", "newsletter": "Newsletter"}
+    out.write_text(json.dumps({"quarter": args.quarter, "quota": QUOTA, "items": [
+        {"id": r["id"], "slug": r["vendor"], "vendor": names[r["vendor"]], "shortlist": r["shortlist"], "category": category(r),
+         "score": r["score"], "reasons": r["reasons"], "filtered_out": r["why_not"] or None, "newsletter": r["shortlist"],
+         "top": bool(r.get("top")), "segments": r.get("segments") or [], "type": r["type"], "impact": impact_of(r),
+         "headline": r.get("headline") or r["summary"], "blurb": r.get("blurb") or r["summary"], "line": ten_words(r),
+         "date": r.get("date"), "event_date": r.get("event_date"), "source": src[r["source"]], "url": r.get("url")}
+        for r in rows]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    write_backup(args.quarter, w, [r for r in rows if not r["shortlist"]], names)
+    print(f"wrote {out.relative_to(ROOT)}: shortlist {len(short)} ({', '.join(f'{n} {c}' for c, n in count.items())}), "
+          f"{len(rows) - len(short)} in newsletters/{args.quarter}.backup.md")
+
+
+def write_backup(q, w, rows, names):
+    """Everything not in the shortlist, one line each (max. 10 words) with its source link: the back-up of the
+    edition. The blog article shows only the reviewed shortlist."""
+    y, n = parse_quarter(q)
+    lines = [f"# Project Management Software Q{n} {y}: other updates", "",
+             f"Research window {w['from']} to {w['to']}. Items found but not in the reviewed top {SHORTLIST} "
+             "(blog article and newsletter), one line each with its source. Generated by `scripts/updates.py candidates`.", ""]
+    for slug in sorted({r["vendor"] for r in rows}, key=lambda s: names[s].lower()):
+        lines += [f"## {names[slug]}", ""]
+        for r in sorted((r for r in rows if r["vendor"] == slug), key=lambda r: day_of(r)):
+            note = f" ({r['why_not']})" if r.get("why_not") else ""
+            lines.append(f"- {day_of(r)} · {ten_words(r)} · [source]({r['url']}){note}")
+        lines.append("")
+    (ROOT / "newsletters" / f"{q}.backup.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def cmd_picks(args):
-    """Suggested picks from the candidates: every newsletter item, the suggested highlights (top) as Highlights.
-    Edit the file (drop items, move highlights, change tags), then pass it to hubspot_draft.py."""
+    """Suggested newsletter selection from the shortlist (PICK_MIX: 6 product, 4 company, 1 webinar, 1 case study;
+    max. 2 per vendor; the 3 best product items from 3 vendors as Highlights). Johannes reviews the shortlist and
+    changes the picks; `dropped` lists shortlist items he takes out of the blog article too."""
     cands = json.loads((ROOT / "newsletters" / f"{args.quarter}.candidates.json").read_text(encoding="utf-8"))["items"]
+    short = [it for it in cands if it["shortlist"]]
     out = ROOT / "newsletters" / f"{args.quarter}.picks.json"
     if out.exists() and not args.force:
         sys.exit(f"{out.relative_to(ROOT)} exists (Johannes may have edited it); use --force to overwrite")
-    picked = {it["id"]: {"top": it["top"], "segments": it["segments"], "type": it["type"], "vendor": it["vendor"],
-                         "headline": it["headline"]} for it in cands if it["newsletter"]}
-    out.write_text(json.dumps({"quarter": args.quarter, "status": "draft", "picked": picked}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"wrote {out.relative_to(ROOT)}: {len(picked)} picks, {sum(p['top'] for p in picked.values())} highlights")
+    chosen, per_vendor = [], {}
+    for cat, n in PICK_MIX.items():
+        for it in sorted((it for it in short if it["category"] == cat), key=lambda it: -it["score"]):
+            if sum(c["category"] == cat for c in chosen) >= n:
+                break
+            if per_vendor.get(it["slug"], 0) < PICK_VENDOR_CAP:
+                chosen.append(it)
+                per_vendor[it["slug"]] = per_vendor.get(it["slug"], 0) + 1
+    tops, seen = set(), set()
+    for it in sorted((it for it in chosen if it["category"] == "product"), key=lambda it: -it["score"]):
+        if it["slug"] not in seen and len(tops) < 3:
+            tops.add(it["id"])
+            seen.add(it["slug"])
+    picked = {it["id"]: {"top": it["id"] in tops, "segments": it["segments"], "type": it["type"], "slug": it["slug"],
+                         "vendor": it["vendor"], "headline": it["headline"], "score": it["score"]} for it in chosen}
+    out.write_text(json.dumps({"quarter": args.quarter, "status": "draft", "picked": picked, "dropped": []},
+                              ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"wrote {out.relative_to(ROOT)}: {len(picked)} picks, {len(tops)} highlights")
 
 
 def main():

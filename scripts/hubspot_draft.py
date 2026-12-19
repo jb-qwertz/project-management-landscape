@@ -9,8 +9,8 @@ published: Johannes checks both drafts in HubSpot, publishes the article and pre
 
 --quarter is the edition key (the quarter covered); the issue is dated the 1st of the following month
 (2026-Q4 -> Friday, 1 January 2027; subject "Project Management Software: January 2027").
---picks: {"picked": {"<id>": {"top": bool, "segments": [...], "type": ...}}} (scripts/updates.py picks writes a
-suggestion; the picks page will write the same shape later). segments and type in a pick override the candidate's tags.
+--picks: {"picked": {"<id>": {"top": bool, "segments": [...], "type": ...}}, "dropped": ["<id>", ...]}
+(scripts/updates.py picks writes a suggestion from the shortlist; Johannes changes it after his review). segments and type in a pick override the candidate's tags.
 Items come from newsletters/<quarter>.candidates.json (scripts/updates.py candidates).
 
 Email layout (as the master): tagline "Your quarterly update: Project Management Software" with the tag legend under
@@ -18,9 +18,9 @@ it (kept from the master), then "Highlights" (picks marked top) and "Updates" (a
 type). Each item: Segment chips in brand teal, Type chip in dark teal, "<Vendor>: <headline>", blurb, source link.
 
 Blog article (docs/newsletter.md, 2026-12-17): one draft post per issue in the blog "Bring your data to life" (EN),
-named "Project Management Software Q<n> YYYY" (quarter covered). It lists ALL findings of the research window, also
-those typed "Others" (events, articles, awards, hiring), not only the picks: Highlights first, then one section per
-segment. Featured image: the current analysis/capability-heatmap-grouped.png, uploaded to the HubSpot file manager.
+named "Project Management Software Q<n> YYYY" (quarter covered). It lists the reviewed shortlist of up to 50 items
+(Johannes, 2026-12-19; shortlist items listed under "dropped" in the picks file are left out): Highlights first, then
+one section per segment. Everything else is kept in newsletters/<quarter>.backup.md only. Featured image: the current analysis/capability-heatmap-grouped.png, uploaded to the HubSpot file manager.
 The email's website icon links to the article. --no-blog skips it.
 
 Record: the draft ids go to newsletters/<quarter>.drafts.json. A rerun builds fresh drafts and renames the earlier
@@ -78,9 +78,10 @@ def grouped(q, picks_path):
     assert list(SEGMENT_LABELS) == [s["id"] for s in yaml.safe_load((ROOT / "data" / "segments.yaml").read_text())["segments"]], \
         "SEGMENT_LABELS out of step with data/segments.yaml"
     cands = json.loads((ROOT / "newsletters" / f"{q}.candidates.json").read_text())["items"]
-    picked = json.loads(pathlib.Path(picks_path).read_text())
-    picked = picked.get("data", picked).get("picked", {})
-    groups = {"top": [], "updates": [], "all": []}  # all = every finding of the window, for the blog article
+    doc = json.loads(pathlib.Path(picks_path).read_text())
+    doc = doc.get("data", doc)
+    picked, dropped = doc.get("picked", {}), set(doc.get("dropped", []))
+    groups = {"top": [], "updates": [], "all": []}  # all = the reviewed shortlist (minus dropped), for the blog article
     bad = []
     for it in cands:
         p = picked.get(it["id"])
@@ -90,6 +91,8 @@ def grouped(q, picks_path):
                     and it.get("type") in TYPES):
                 bad.append(it["id"])
             groups["top" if p.get("top") else "updates"].append(it)
+        if not (it.get("shortlist") or p) or it["id"] in dropped:
+            continue  # not in the reviewed top 50: back-up file only (newsletters/<quarter>.backup.md)
         if it.get("segments") and set(it["segments"]) <= set(SEGMENT_LABELS) and it.get("type") in BLOG_TYPES:
             groups["all"].append(it)
         else:
@@ -150,8 +153,8 @@ def blog_post(groups, q):
     period = research_period(q)
     rest = [it for it in groups["all"] if not it.get("highlight")]
     vendors = len({it["vendor"] for it in groups["all"]})
-    body = [f"<p>All updates we tracked {period} from public sources of the project management software vendors in "
-            f"our landscape. <br>The short version goes out as our quarterly newsletter. "
+    body = [f"<p>The {len(groups['all'])} most relevant updates for users that we tracked {period} from public sources of "
+            f"the project management software vendors in our landscape. <br>A short selection goes out as our quarterly newsletter. "
             f'You can sign up for it on our <a href="{SIGNUP}" rel="noopener" target="_blank">website</a>.</p>\n<!--more-->\n',
             legend_html() + "\n"]
     if groups["top"]:
