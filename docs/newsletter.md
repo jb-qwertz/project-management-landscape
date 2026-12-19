@@ -17,8 +17,11 @@ Quarterly newsletter for external subscribers, built from public vendor news on 
 | 2026-12-17 | Email master "Newsletter EN: PM template": Claude copies the "Newsletter EN: RE Ops template" and changes name, tagline and tag legend; design unchanged. Each issue copies the master; the master is never edited per issue. |
 | 2026-12-17 | The email never mentions GitHub, the repo, PRs or internal file paths. Summaries are our own words with links; no copied vendor text. |
 | 2026-12-18 | Welcome email "Newsletter EN: PM welcome" (HubSpot email 542113315031, draft) for form sign-ups: copy of the master with a small capability heatmap (`analysis/capability-heatmap-email.png`, nine capability groups) right above Highlights, 3 highlights and 7 updates from Q4 2026, no links in the items. Built by `scripts/hubspot_welcome.py`; sources are kept in the script. |
+| 2026-12-19 | Ranking before review: hard filter on news that affects customers and users directly (no thought leadership, no internal operational shifts), score, then a shortlist of 50 by category: product updates that change functionality or UX 50%, company news 30%, upcoming webinars 10%, case studies 10%. Johannes reviews the 50 and chooses 10 to 15 for the newsletter. Details: `quarterly-update.md`, step 6. |
+| 2026-12-19 | The blog article shows only the reviewed top 50. Everything else is kept in the repo as one line of max. 10 words with its source link (`newsletters/<YYYY-Qn>.backup.md`). |
+| 2026-12-19 | Each quarter, Claude replaces the welcome email's content with the new issue (same items), keeping the welcome header and the capability map. Two versions of the same email: welcome (form follow-up) and the quarterly send. |
 
 ## Open items
 
-- Research runbook (`docs/quarterly-update.md`), update ledger and scripts (adapted from the monitoring repo's `updates.py` and `hubspot_draft.py`).
+- Research runbook, ledger and scripts: done 2026-12-18 (`docs/quarterly-update.md`, `scripts/updates.py`, `scripts/hubspot_draft.py`). A test fetch on 2026-12-18 recorded Q4 2026 items up to that day; the run on 2027-01-01 continues from there.
 - Picks page and relevance score for the quarterly selection.

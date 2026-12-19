@@ -11,6 +11,13 @@ Nothing is sent or published: the result is a draft. Johannes connects it to the
   python3 scripts/hubspot_welcome.py [--dry-run]
 
 Each run uploads the heatmap again and creates a new draft (nothing is renamed or deleted).
+
+Quarterly refresh (Johannes, 2026-12-19): once the issue content is decided, the welcome email becomes the same email as
+the issue (same Highlights and Updates, with source links), plus the welcome header and the heatmap above Highlights.
+It updates the live welcome email WELCOME_ID in place (its draft version, so the form keeps sending it), and goes live
+only with --publish:
+
+  python3 scripts/hubspot_welcome.py --quarter 2026-Q4 --picks newsletters/2026-Q4.picks.json [--dry-run] [--publish]
 Auth: as scripts/hubspot_master.py (service key injected by the cloud environment, or HUBSPOT_SERVICE_KEY).
 """
 import argparse
@@ -24,6 +31,7 @@ from PIL import Image
 
 from hubspot_master import API, FONTS, ROOT, SEGMENT_BG, TYPE_BG, call, chip, session
 
+WELCOME_ID = "542113315031"  # "Newsletter EN: PM welcome", the form's follow-up email (live since 2026-12-18)
 MASTER_ID = "541508562152"  # "Newsletter EN: PM template" (Johannes edits it in HubSpot; never PATCH it)
 NAME = "Newsletter EN: PM welcome"
 SUBJECT = "Welcome to Project Management Software"
@@ -175,10 +183,77 @@ def build(content, heatmap_url, heatmap_size):
     return content
 
 
+def welcome_text(period):
+    return ("Thank you for signing up. Every quarter, this newsletter sums up what changed at the project management "
+            "vendors we track. To start, here is how the tools compare across nine capability groups, followed by our "
+            f"latest issue: a selection of vendor updates {period}.")
+
+
+def decorate(content, heatmap_url, heatmap_size, text):
+    """Welcome header (welcome line instead of the date, text after the legend) and the heatmap above Highlights."""
+    widgets, sections = content["widgets"], content["flexAreas"]["main"]["sections"]
+    head = next(w for w in widgets.values() if "Your quarterly update" in (w.get("body", {}).get("html") or ""))
+    h = head["body"]["html"]
+    h = re.sub(r"(<p[^>]*>).*?(</p>)", rf"\g<1>{WELCOME_LINE}\g<2>", h, count=1, flags=re.S)
+    head["body"]["html"] = h.replace(FONTS, f'<p style="text-align: center;">{text}</p>{FONTS}', 1)
+    logo = next(w for w in widgets.values() if w.get("body", {}).get("path") == "@hubspot/image_email")
+    img = copy.deepcopy(logo)
+    img["name"] = img["id"] = "module_welcome_heatmap"
+    w, h_ = heatmap_size
+    img["body"]["img"] = {"alt": HEATMAP_ALT, "src": heatmap_url, "width": 600, "height": round(600 * h_ / w)}
+    img["body"].pop("link", None)
+    img["body"]["hs_wrapper_css"] = {"padding-bottom": "10px", "padding-left": "0px", "padding-right": "0px", "padding-top": "10px"}
+    widgets[img["id"]] = img
+    for sec in sections:
+        ids = sec["columns"][0]["widgets"]
+        hi = next((i for i, wid in enumerate(ids) if re.search(r"<h1>Highlights</h1>", widgets[wid].get("body", {}).get("html") or "")), None)
+        if hi is not None:
+            ids.insert(hi, img["id"])
+            return content
+    sys.exit("no Highlights section in the issue content")
+
+
+def refresh_from_issue(a):
+    """Welcome email = the quarter's issue + welcome header + heatmap, written into the live welcome email's draft."""
+    from hubspot_draft import fill, grouped, issue_date, research_period
+    s = session()
+    master = call(s, "GET", f"{API}/{MASTER_ID}")
+    groups = grouped(a.quarter, a.picks)
+    content = fill(copy.deepcopy(master["content"]), groups, issue_date(a.quarter))
+    url, size = ("https://example.invalid/heatmap.png", Image.open(HEATMAP).size) if a.dry_run else upload_heatmap(s)
+    content = decorate(content, url, size, welcome_text(research_period(a.quarter)))
+    n = len(groups["top"]) + len(groups["updates"])
+    content["widgets"]["preview_text"]["body"]["value"] = f"How project management tools compare, plus {n} vendor updates from our latest issue"
+    patch = {"subject": SUBJECT, "content": content}
+    if a.dry_run:
+        out = ROOT / "build" / "hubspot-welcome.json"
+        out.parent.mkdir(exist_ok=True)
+        out.write_text(json.dumps(patch, indent=1))
+        print("dry run:", out, {k: len(v) for k, v in groups.items()})
+        return
+    cur = call(s, "GET", f"{API}/{WELCOME_ID}")
+    if cur.get("name") != NAME:
+        sys.exit(f"email {WELCOME_ID} is {cur.get('name')!r}, not {NAME!r}; refusing to change it")
+    call(s, "PATCH", f"{API}/{WELCOME_ID}/draft", json=patch)
+    if a.publish:
+        call(s, "POST", f"{API}/{WELCOME_ID}/draft/push-live")
+    done = call(s, "GET", f"{API}/{WELCOME_ID}/draft")
+    print(json.dumps({"id": WELCOME_ID, "items": n, "published": bool(a.publish), "heatmap": url,
+                      "edit": f"https://app-eu1.hubspot.com/email/147458920/edit/{WELCOME_ID}/content",
+                      "draft_updated": done.get("updatedAt")}))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dry-run", action="store_true", help="write build/hubspot-welcome.json, create nothing")
+    ap.add_argument("--dry-run", action="store_true", help="write build/hubspot-welcome.json, change nothing")
+    ap.add_argument("--quarter", help="refresh the live welcome email from this edition's issue (needs --picks)")
+    ap.add_argument("--picks")
+    ap.add_argument("--publish", action="store_true", help="with --quarter: push the updated draft live")
     a = ap.parse_args()
+    if a.quarter:
+        if not a.picks:
+            sys.exit("--quarter needs --picks")
+        return refresh_from_issue(a)
     s = session()
     master = call(s, "GET", f"{API}/{MASTER_ID}")
     if a.dry_run:

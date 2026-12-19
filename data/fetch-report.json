@@ -1,0 +1,511 @@
+{
+ "run": "2026-12-18",
+ "since": "2026-10-01",
+ "sources": [
+  {
+   "vendor": "openproject",
+   "source": "web",
+   "url": "https://www.openproject.org/blog/",
+   "status": "ok",
+   "found": 18,
+   "new": 18
+  },
+  {
+   "vendor": "openproject",
+   "source": "web",
+   "url": "https://www.openproject.org/press/",
+   "status": "ok",
+   "found": 35,
+   "new": 0
+  },
+  {
+   "vendor": "openproject",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/openproject/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-12-13"
+  },
+  {
+   "vendor": "notion",
+   "source": "web",
+   "url": "https://www.notion.com/releases",
+   "status": "ok",
+   "found": 22,
+   "new": 1
+  },
+  {
+   "vendor": "notion",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/notionhq/",
+   "status": "ok",
+   "found": 10,
+   "new": 0,
+   "oldest": "2026-12-09"
+  },
+  {
+   "vendor": "plane",
+   "source": "web",
+   "url": "https://plane.so/changelog",
+   "status": "ok",
+   "found": 9,
+   "new": 6
+  },
+  {
+   "vendor": "plane",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/planepowers/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-12-02"
+  },
+  {
+   "vendor": "microsoft-planner-project",
+   "source": "web",
+   "url": "https://techcommunity.microsoft.com/category/planner/blog/plannerblog",
+   "status": "ok",
+   "found": 11,
+   "new": 0
+  },
+  {
+   "vendor": "smartsheet",
+   "source": "web",
+   "url": "https://www.smartsheet.com/content-center/news",
+   "status": "ok",
+   "found": 6,
+   "new": 6
+  },
+  {
+   "vendor": "smartsheet",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/smartsheet-com/",
+   "status": "ok",
+   "found": 11,
+   "new": 11,
+   "oldest": "2026-12-05"
+  },
+  {
+   "vendor": "wrike",
+   "source": "web",
+   "url": "https://www.wrike.com/newsroom/",
+   "status": "ok",
+   "found": 6,
+   "new": 0
+  },
+  {
+   "vendor": "wrike",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/wrike/",
+   "status": "ok",
+   "found": 10,
+   "new": 0,
+   "oldest": "2026-12-08"
+  },
+  {
+   "vendor": "procore",
+   "source": "web",
+   "url": "https://www.procore.com/press",
+   "status": "ok",
+   "found": 235,
+   "new": 6
+  },
+  {
+   "vendor": "procore",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/procore-technologies/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-12-02"
+  },
+  {
+   "vendor": "jira",
+   "source": "web",
+   "url": "https://www.atlassian.com/blog/app/jira",
+   "status": "ok",
+   "found": 11,
+   "new": 3
+  },
+  {
+   "vendor": "jira",
+   "source": "web",
+   "url": "https://www.atlassian.com/blog/company-news",
+   "status": "ok",
+   "found": 10,
+   "new": 10
+  },
+  {
+   "vendor": "jira",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/atlassian/",
+   "status": "ok",
+   "found": 11,
+   "new": 11,
+   "oldest": "2026-12-10"
+  },
+  {
+   "vendor": "celoxis",
+   "source": "web",
+   "url": "https://www.celoxis.com/blog",
+   "status": "ok",
+   "found": 18,
+   "new": 18
+  },
+  {
+   "vendor": "celoxis",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/celoxis/",
+   "status": "ok",
+   "found": 11,
+   "new": 1,
+   "oldest": "2026-05-14"
+  },
+  {
+   "vendor": "scoro",
+   "source": "web",
+   "url": "https://www.scoro.com/blog/category/version-updates/",
+   "status": "ok",
+   "found": 45,
+   "new": 4
+  },
+  {
+   "vendor": "scoro",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/scoro-software/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-12-08"
+  },
+  {
+   "vendor": "teamleader-focus",
+   "source": "web",
+   "url": "https://www.teamleader.eu/blog",
+   "status": "ok",
+   "found": 21,
+   "new": 7
+  },
+  {
+   "vendor": "teamleader-focus",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/teamleader/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-11-20"
+  },
+  {
+   "vendor": "paymo",
+   "source": "web",
+   "url": "https://www.paymoapp.com/blog/category/product-updates/",
+   "status": "ok",
+   "found": 20,
+   "new": 1
+  },
+  {
+   "vendor": "paymo",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/paymo/",
+   "status": "ok",
+   "found": 1,
+   "new": 0,
+   "oldest": "2026-03-12"
+  },
+  {
+   "vendor": "factro",
+   "source": "web",
+   "url": "https://www.factro.de/presse/",
+   "status": "ok",
+   "found": 0,
+   "new": 0
+  },
+  {
+   "vendor": "factro",
+   "source": "web",
+   "url": "https://www.factro.de/blog/",
+   "status": "ok",
+   "found": 20,
+   "new": 20
+  },
+  {
+   "vendor": "factro",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/factro/",
+   "status": "ok",
+   "found": 9,
+   "new": 2,
+   "oldest": "2025-12-19"
+  },
+  {
+   "vendor": "stackfield",
+   "source": "web",
+   "url": "https://www.stackfield.com/blog",
+   "status": "ok",
+   "found": 18,
+   "new": 11
+  },
+  {
+   "vendor": "stackfield",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/stackfield/",
+   "status": "ok",
+   "found": 11,
+   "new": 11,
+   "oldest": "2026-11-12"
+  },
+  {
+   "vendor": "zoho-projects",
+   "source": "web",
+   "url": "https://www.zoho.com/blog/projects/",
+   "status": "ok",
+   "found": 9,
+   "new": 1
+  },
+  {
+   "vendor": "planisware",
+   "source": "web",
+   "url": "https://planisware.com/resources/resource-centre/corporate-news",
+   "status": "ok",
+   "found": 20,
+   "new": 0
+  },
+  {
+   "vendor": "planisware",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/planisware/",
+   "status": "ok",
+   "found": 10,
+   "new": 0,
+   "oldest": "2026-12-04"
+  },
+  {
+   "vendor": "projectlibre",
+   "source": "web",
+   "url": "https://projectlibre.com/blogs/",
+   "status": "ok",
+   "found": 21,
+   "new": 1
+  },
+  {
+   "vendor": "projectlibre",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/projectlibre/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-12-15"
+  },
+  {
+   "vendor": "teamwork",
+   "source": "web",
+   "url": "https://www.teamwork.com/about/press/",
+   "status": "ok",
+   "found": 2,
+   "new": 1
+  },
+  {
+   "vendor": "teamwork",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/teamwork-com/",
+   "status": "ok",
+   "found": 11,
+   "new": 11,
+   "oldest": "2026-11-24"
+  },
+  {
+   "vendor": "awork",
+   "source": "web",
+   "url": "https://www.awork.com/press",
+   "status": "ok",
+   "found": 3,
+   "new": 0
+  },
+  {
+   "vendor": "awork",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/awork-com/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-11-13"
+  },
+  {
+   "vendor": "activecollab",
+   "source": "web",
+   "url": "https://activecollab.com/whats-new",
+   "status": "ok",
+   "found": 11,
+   "new": 9
+  },
+  {
+   "vendor": "activecollab",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/activecollab/",
+   "status": "ok",
+   "found": 10,
+   "new": 7,
+   "oldest": "2026-09-17"
+  },
+  {
+   "vendor": "meistertask",
+   "source": "web",
+   "url": "https://www.meistertask.com/pages/updates",
+   "status": "ok",
+   "found": 13,
+   "new": 5
+  },
+  {
+   "vendor": "meistertask",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/meisterlabs-gmbh/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-11-26"
+  },
+  {
+   "vendor": "projectmanager",
+   "source": "web",
+   "url": "https://www.projectmanager.com/blog",
+   "status": "ok",
+   "found": 17,
+   "new": 17
+  },
+  {
+   "vendor": "basecamp",
+   "source": "web",
+   "url": "https://basecamp.com/updates",
+   "status": "ok",
+   "found": 39,
+   "new": 11
+  },
+  {
+   "vendor": "planradar",
+   "source": "web",
+   "url": "https://www.planradar.com/press/",
+   "status": "ok",
+   "found": 8,
+   "new": 0
+  },
+  {
+   "vendor": "planradar",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/planradar/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-11-27"
+  },
+  {
+   "vendor": "planview",
+   "source": "web",
+   "url": "https://newsroom.planview.com/",
+   "status": "ok",
+   "found": 11,
+   "new": 3
+  },
+  {
+   "vendor": "planview",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/planview/",
+   "status": "ok",
+   "found": 11,
+   "new": 11,
+   "oldest": "2026-11-23"
+  },
+  {
+   "vendor": "asana",
+   "source": "web",
+   "url": "https://asana.com/inside-asana/product",
+   "status": "ok",
+   "found": 31,
+   "new": 20
+  },
+  {
+   "vendor": "asana",
+   "source": "web",
+   "url": "https://asana.com/inside-asana/company",
+   "status": "ok",
+   "found": 25,
+   "new": 19
+  },
+  {
+   "vendor": "asana",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/asana/",
+   "status": "ok",
+   "found": 11,
+   "new": 0,
+   "oldest": "2026-12-10"
+  },
+  {
+   "vendor": "clickup",
+   "source": "web",
+   "url": "https://clickup.com/news",
+   "status": "ok",
+   "found": 16,
+   "new": 0
+  },
+  {
+   "vendor": "clickup",
+   "source": "web",
+   "url": "https://clickup.com/press",
+   "status": "ok",
+   "found": 1,
+   "new": 0
+  },
+  {
+   "vendor": "clickup",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/clickup-app/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-12-15"
+  },
+  {
+   "vendor": "monday",
+   "source": "web",
+   "url": "https://monday.com/newsroom",
+   "status": "ok",
+   "found": 6,
+   "new": 0
+  },
+  {
+   "vendor": "monday",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/mondaydotcom/",
+   "status": "ok",
+   "found": 11,
+   "new": 11,
+   "oldest": "2026-12-10"
+  },
+  {
+   "vendor": "primavera-p6",
+   "source": "web",
+   "url": null,
+   "status": "not tracked: No Primavera newsroom: the Oracle corporate newsroom (JavaScript, too slow to fetch) is searched by hand for Primavera; LinkedIn only the Oracle corporate page",
+   "found": 0,
+   "new": 0
+  },
+  {
+   "vendor": "ganttpro",
+   "source": "web",
+   "url": "https://ganttpro.com/product-updates/",
+   "status": "ok",
+   "found": 2,
+   "new": 0
+  },
+  {
+   "vendor": "ganttpro",
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/company/ganttpro/",
+   "status": "ok",
+   "found": 10,
+   "new": 10,
+   "oldest": "2026-10-09"
+  }
+ ]
+}
